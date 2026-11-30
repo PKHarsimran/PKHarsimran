@@ -300,35 +300,35 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-f55c94883c793526-mobile.svg">
-  <img src="./profile/arcade/heist-f55c94883c793526.svg" alt="Signal Heist. Route: C, then B, then A. Gate A: Website Downloader, v2.7.0. Patch version: ones digit. Gate B: Days with activity, 364. Take the ones digit. Gate C: Stars / selected 3 projects, 264. Take the ones digit. Choose a three-digit code below." width="100%">
+  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-800a79e1e25e4b03-mobile.svg">
+  <img src="./profile/arcade/heist-800a79e1e25e4b03.svg" alt="Signal Heist. Route: C, then B, then A. Gate A: Website Downloader, v2.7.0. Minor version: ones digit. Gate B: Last 30 days / contributions, 230. Take the ones digit. Gate C: Stars / selected 3 projects, 265. Take the ones digit. Choose a three-digit code below." width="100%">
 </picture>
 </p>
 
 **Three clues → one code → a tiny creature.** Take each gate’s digit, follow the printed route, and open a code hatch.
 
 <details>
-<summary><strong>🔐 Hatch 01</strong> · <code>440</code></summary>
+<summary><strong>🔐 Hatch 01</strong> · <code>507</code></summary>
 <br>
 
-🔓 **Signal recovered.** C → B → A gives **440**.
+🔓 **Signal recovered.** C → B → A gives **507**.
 
 | Gate | Clue | Digit |
 | --- | --- | ---: |
-| A | Website Downloader: v2.7.0 | 0 |
-| B | Days with activity: 364 | 4 |
-| C | Stars / selected 3 projects: 264 | 4 |
+| A | Website Downloader: v2.7.0 | 7 |
+| B | Last 30 days / contributions: 230 | 0 |
+| C | Stars / selected 3 projects: 265 | 5 |
 
 **Next side quest:** [Explore Website Downloader](https://github.com/PKHarsimran/website-downloader) — the real tool behind gate A.
 
-<p><img src="./profile/arcade/relic-f55c94883c793526.svg" alt="Snapshot relic F55C9488: Signal Sprout, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
+<p><img src="./profile/arcade/relic-800a79e1e25e4b03.svg" alt="Snapshot relic 800A79E1: Port Nomad, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
 
-[Open your creature art](./profile/arcade/relic-f55c94883c793526.svg)
+[Open your creature art](./profile/arcade/relic-800a79e1e25e4b03.svg)
 
 </details>
 
 <details>
-<summary><strong>🔐 Hatch 02</strong> · <code>903</code></summary>
+<summary><strong>🔐 Hatch 02</strong> · <code>970</code></summary>
 <br>
 
 ↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
@@ -336,7 +336,7 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 </details>
 
 <details>
-<summary><strong>🔐 Hatch 03</strong> · <code>577</code></summary>
+<summary><strong>🔐 Hatch 03</strong> · <code>644</code></summary>
 <br>
 
 ↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
@@ -347,12 +347,12 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 <summary><strong>⏪ Checkpoint rewind</strong> <sub>· what changed?</sub></summary>
 <br>
 
-Snapshots: **2026-11-28 17:34:24** → **2026-11-29 17:53:53** UTC. Comparing the three selected public projects.
+Snapshots: **2026-11-29 17:53:53** → **2026-11-30 22:37:52** UTC. Comparing the three selected public projects.
 
 | Project | Signal | Before | Now |
 | --- | --- | --- | --- |
-| SwiftIOC | latest commit at | 2026-11-28T16:35:48Z | 2026-11-29T17:52:22Z |
-| Website Downloader | stars | 246 | 247 |
+| SwiftIOC | latest commit at | 2026-11-29T17:52:22Z | 2026-11-30T20:46:23Z |
+| Website Downloader | stars | 247 | 248 |
 
 </details>
 
