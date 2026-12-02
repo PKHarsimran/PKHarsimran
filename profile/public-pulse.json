@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:37:52Z",
+  "generated_at": "2026-12-02T06:56:48Z",
   "scope": "three selected public repositories",
   "projects": [
     {
@@ -9,12 +9,12 @@
       "url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
       "default_branch": "main",
       "stars": 16,
-      "latest_commit_at": "2026-11-30T20:46:23Z",
+      "latest_commit_at": "2026-12-01T23:11:19Z",
       "release": "v0.1.0",
       "release_state": "published",
       "release_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/releases/tag/v0.1.0",
-      "ci": "PASSING",
-      "ci_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/actions/runs/46500419381"
+      "ci": "FAILING",
+      "ci_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/actions/runs/46703013932"
     },
     {
       "repo": "IOC-Inspector",
