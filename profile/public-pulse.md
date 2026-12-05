@@ -1,12 +1,12 @@
 # Public build radar
 
-Generated 2026-12-04T18:00:03Z. This is a snapshot of three explicitly selected public repositories.
+Generated 2026-12-05T18:01:34Z. This is a snapshot of three explicitly selected public repositories.
 
 | Project | CI run | Latest release | Stars | Default-branch commit |
 | --- | --- | --- | ---: | --- |
-| [SwiftIOC](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector) | [PASSING](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/actions/runs/47334603383) | [v0.1.0](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/releases/tag/v0.1.0) | 16 | 2026-12-04T12:28:41Z |
+| [SwiftIOC](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector) | [PASSING](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/actions/runs/47334603383) | [v0.1.0](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector/releases/tag/v0.1.0) | 16 | 2026-12-05T16:47:02Z |
 | [IOC Inspector](https://github.com/PKHarsimran/IOC-Inspector) | [PASSING](https://github.com/PKHarsimran/IOC-Inspector/actions/runs/40607057408) | [v0.2.0](https://github.com/PKHarsimran/IOC-Inspector/releases/tag/v0.2.0) | 1 | 2026-10-28T00:10:26Z |
-| [Website Downloader](https://github.com/PKHarsimran/website-downloader) | [PASSING](https://github.com/PKHarsimran/website-downloader/actions/runs/40204274599) | [v2.7.0](https://github.com/PKHarsimran/website-downloader/releases/tag/v2.7.0) | 248 | 2026-10-25T14:52:26Z |
+| [Website Downloader](https://github.com/PKHarsimran/website-downloader) | [PASSING](https://github.com/PKHarsimran/website-downloader/actions/runs/47443305793) | [v2.7.0](https://github.com/PKHarsimran/website-downloader/releases/tag/v2.7.0) | 248 | 2026-12-04T23:01:48Z |
 
 Commit activity includes automation and all authors. A CI result describes the latest listed workflow run, not every branch or a security assessment.
 
