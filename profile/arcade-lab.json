@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-06T17:54:11Z",
-  "calendar_observed_at": "2026-12-06T17:54:11Z",
-  "fingerprint": "e320c3ebdb0c6f1f9e4ee9b76cd809da7f0614b5b35ffc0eddd7b89d7155391b",
-  "serial": "E320C3EB",
-  "asset_id": "e320c3ebdb0c6f1f",
+  "generated_at": "2026-12-07T22:54:25Z",
+  "calendar_observed_at": "2026-12-07T22:54:25Z",
+  "fingerprint": "bae14393990faa11a1f0403d042c1a737151a974dc9bc5c8b4ad93666a2a1e17",
+  "serial": "BAE14393",
+  "asset_id": "bae14393990faa11",
   "retained": [
-    "b88dd5ec8f643bc8",
     "3ad532125d892774",
     "a0d8e054b0fa3b9c",
     "3cd757d92a7fae66",
@@ -20,14 +19,15 @@
     "2a5083968f220589",
     "c1efa9e4e35aa798",
     "cb11fe315e41a345",
-    "e320c3ebdb0c6f1f"
+    "e320c3ebdb0c6f1f",
+    "bae14393990faa11"
   ],
   "assets": {
-    "heist": "arcade/heist-e320c3ebdb0c6f1f.svg",
-    "mobile": "arcade/heist-e320c3ebdb0c6f1f-mobile.svg",
-    "relic": "arcade/relic-e320c3ebdb0c6f1f.svg"
+    "heist": "arcade/heist-bae14393990faa11.svg",
+    "mobile": "arcade/heist-bae14393990faa11-mobile.svg",
+    "relic": "arcade/relic-bae14393990faa11.svg"
   },
-  "relic_name": "Null Navigator",
+  "relic_name": "Packet Pixie",
   "gates": [
     {
       "id": "A",
@@ -42,19 +42,19 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Days with activity",
-      "display": "364",
+      "display": "365",
       "hint": "Take the ones digit.",
-      "value": 364,
-      "digit": 4
+      "value": 365,
+      "digit": 5
     },
     {
       "id": "C",
       "label": "BUILD RADAR",
-      "source": "Passing checks / selected 3",
-      "display": "3",
+      "source": "Stars / selected 3 projects",
+      "display": "265",
       "hint": "Take the ones digit.",
-      "value": 3,
-      "digit": 3
+      "value": 265,
+      "digit": 5
     }
   ],
   "route": [
@@ -62,42 +62,16 @@
     "A",
     "C"
   ],
-  "solution": "403",
+  "solution": "505",
   "choices": [
-    "403",
-    "540",
-    "866"
+    "968",
+    "505",
+    "642"
   ],
   "tool_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
   "tool_name": "SwiftIOC",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-05T18:01:34Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 16,
-          "latest_commit_at": "2026-12-05T16:47:02Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 248,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-06T17:54:11Z",
       "projects": [
         {
@@ -123,12 +97,38 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2026-12-07T22:54:25Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 16,
+          "latest_commit_at": "2026-12-07T21:19:56Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 248,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-05T16:47:02Z",
-        "after": "2026-12-06T14:01:25Z"
+        "before": "2026-12-06T14:01:25Z",
+        "after": "2026-12-07T21:19:56Z"
       }
     ]
   },
