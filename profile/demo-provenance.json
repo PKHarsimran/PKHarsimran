@@ -1,5 +1,5 @@
 {
-  "week": "2026-W49",
+  "week": "2026-W50",
   "sources": {
     "inspector": {
       "repo": "IOC-Inspector",
@@ -29,47 +29,47 @@
     "fonts/space-grotesk-buttons-600.woff2": "3d106765eeb228521ae6077d840e079502bfa7f18946b96160f1e1365cb63f92",
     "fonts/ibm-plex-mono-500.ttf": "fe5309e701fc1820dbe7adf04efc572ef6d4bc01ba45c5c8bc16096ca798cf7a"
   },
-  "fingerprint": "284c83ff363e62b3a29bf3a481f9d2b0fd261fe36bc331296e75ae7c7ec185b8",
-  "recorded_at": "2026-11-30T23:42:04.759178+00:00",
+  "fingerprint": "a85a920c11b785467936d28a5abadcfb86ed1c6e615db796eeb1cc99d6ec078d",
+  "recorded_at": "2026-12-08T00:02:48.000312+00:00",
   "method": "VHS records guided terminal presentations of actual released CLI executions. Commands use the isolated venv Python; results come from verified generated files, not canned product output.",
   "reels": {
     "inspector": {
-      "sha256": "ba96b869d90fd5494c4186b90f2b58f8fe98174c2dfaaa399deb6f3a8b574ebe",
+      "sha256": "a1d7551ed5e633159c70e54bdffcff7836356f30b063abe7e058dd8bf0fd77a4",
       "width": 964,
       "height": 858,
-      "duration_ms": 14120,
-      "bytes": 200279
+      "duration_ms": 14040,
+      "bytes": 198959
     },
     "inspector-mobile": {
-      "sha256": "6d3b5637313901d10491c2f8aa2539af561af9213f6414135cab3a35c88ec2c8",
+      "sha256": "ade43a9ca12b53cde80ab2d531af04bbded401f935d7d8f7a8e19effc9ffec14",
       "width": 656,
       "height": 858,
       "duration_ms": 14040,
-      "bytes": 198095
+      "bytes": 197817
     },
     "downloader": {
-      "sha256": "c0914d909e29b248d0571fd3fc1305a46216c815b93472c1790aff2fd7a7e04a",
+      "sha256": "0db1450d2729847e785d9e243c62765717231a67306b89ea5ab0f0b87e977700",
       "width": 964,
       "height": 858,
       "duration_ms": 14360,
-      "bytes": 216791
+      "bytes": 217656
     },
     "downloader-mobile": {
-      "sha256": "6c1bc5baec32e53344df942e4fe2cb46e196b6b75725b8dc0924aa028b3ed7a2",
+      "sha256": "79fde91712030c51f6f775d97b314ac0822ad8c7859c6239be597c26b148b48b",
       "width": 656,
       "height": 858,
       "duration_ms": 14360,
-      "bytes": 216293
+      "bytes": 216660
     }
   },
   "transcripts": {
     "inspector": {
       "path": "inspector-demo.md",
-      "sha256": "eb77adb86fdbdb2496770c06cd20bfe2ff8f7fe7e2aadaa8afa1fa439404ab77"
+      "sha256": "ae100e6c80a1d9e6bb1395e0b47e89d1597a99b9469bf710d3d59bbb0797337f"
     },
     "downloader": {
       "path": "downloader-demo.md",
-      "sha256": "8aa9c26b9f4233a6b695de956f0507a796c1728d76107f40ad8cf016eba9bbba"
+      "sha256": "aea0846d9249f239256d10c2a9de36e337e59cc341850f8d69edc805103dfadd"
     }
   }
 }
