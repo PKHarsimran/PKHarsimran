@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-07T22:54:25Z",
-  "calendar_observed_at": "2026-12-07T22:54:25Z",
-  "fingerprint": "bae14393990faa11a1f0403d042c1a737151a974dc9bc5c8b4ad93666a2a1e17",
-  "serial": "BAE14393",
-  "asset_id": "bae14393990faa11",
+  "generated_at": "2026-12-08T21:23:29Z",
+  "calendar_observed_at": "2026-12-08T21:23:29Z",
+  "fingerprint": "9615277c1d836115b794db6be5266b571d4257c539e2166fbf7bb97abd9a7ad3",
+  "serial": "9615277C",
+  "asset_id": "9615277c1d836115",
   "retained": [
-    "3ad532125d892774",
     "a0d8e054b0fa3b9c",
     "3cd757d92a7fae66",
     "e591234a22b4b4f8",
@@ -20,14 +19,15 @@
     "c1efa9e4e35aa798",
     "cb11fe315e41a345",
     "e320c3ebdb0c6f1f",
-    "bae14393990faa11"
+    "bae14393990faa11",
+    "9615277c1d836115"
   ],
   "assets": {
-    "heist": "arcade/heist-bae14393990faa11.svg",
-    "mobile": "arcade/heist-bae14393990faa11-mobile.svg",
-    "relic": "arcade/relic-bae14393990faa11.svg"
+    "heist": "arcade/heist-9615277c1d836115.svg",
+    "mobile": "arcade/heist-9615277c1d836115-mobile.svg",
+    "relic": "arcade/relic-9615277c1d836115.svg"
   },
-  "relic_name": "Packet Pixie",
+  "relic_name": "Patch Imp",
   "gates": [
     {
       "id": "A",
@@ -42,19 +42,19 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Days with activity",
-      "display": "365",
+      "display": "366",
       "hint": "Take the ones digit.",
-      "value": 365,
-      "digit": 5
+      "value": 366,
+      "digit": 6
     },
     {
       "id": "C",
       "label": "BUILD RADAR",
       "source": "Stars / selected 3 projects",
-      "display": "265",
+      "display": "266",
       "hint": "Take the ones digit.",
-      "value": 265,
-      "digit": 5
+      "value": 266,
+      "digit": 6
     }
   ],
   "route": [
@@ -62,42 +62,16 @@
     "A",
     "C"
   ],
-  "solution": "505",
+  "solution": "606",
   "choices": [
-    "968",
-    "505",
-    "642"
+    "606",
+    "743",
+    "069"
   ],
   "tool_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
   "tool_name": "SwiftIOC",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-06T17:54:11Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 16,
-          "latest_commit_at": "2026-12-06T14:01:25Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 248,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-07T22:54:25Z",
       "projects": [
         {
@@ -123,12 +97,44 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2026-12-08T21:23:29Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 16,
+          "latest_commit_at": "2026-12-08T15:59:30Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 249,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-06T14:01:25Z",
-        "after": "2026-12-07T21:19:56Z"
+        "before": "2026-12-07T21:19:56Z",
+        "after": "2026-12-08T15:59:30Z"
+      },
+      {
+        "project": "Website Downloader",
+        "field": "stars",
+        "before": 248,
+        "after": 249
       }
     ]
   },
