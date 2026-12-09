@@ -1,12 +1,12 @@
 # SwiftIOC intelligence conveyor
 
-Collection: 2026-12-08T09:33:57Z. Observed: 2026-12-08T22:03:25Z.
+Collection: 2026-12-09T09:14:09Z. Observed: 2026-12-09T14:00:17Z.
 
-- Retained observables: 8,012
-- Retained CVEs: 1,988
-- Duplicates removed in collection: 5,028
-- Last interval: {'added': 7515, 'updated': 54, 'removed': 7515}
-- Latest collection attempt: accepted at 2026-12-08T09:33:45Z
+- Retained observables: 8,064
+- Retained CVEs: 1,936
+- Duplicates removed in collection: 5,027
+- Last interval: {'added': 6918, 'updated': 524, 'removed': 6918}
+- Latest collection attempt: accepted at 2026-12-09T09:14:01Z
 
 Retained snapshot and one collection interval; not threats detected or local incidents. Removed means absent from the retained feed, not benign. Counts do not establish compromise. The conveyor is an illustration.
 
