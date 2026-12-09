@@ -1,6 +1,9 @@
 """Build repository-owned navigation and action buttons, then update their README slots."""
 from html import escape
 import argparse
+from functools import lru_cache
+import hashlib
+import json
 from pathlib import Path
 import re
 from profile_theme import apply_theme
@@ -11,12 +14,12 @@ MINT,VIOLET,PINK,BLUE='#43E6C5','#A995FF','#F36BAA','#69B9FF'
 
 # label, width, accent, treatment, icon
 BUTTONS={
-    'website':('Visit website',140,MINT,'primary','globe'),
-    'linkedin':('LinkedIn',124,VIOLET,'secondary','chat'),
+    'website':('Visit website',144,MINT,'primary','globe'),
+    'linkedin':('LinkedIn',124,VIOLET,'secondary','linkedin'),
     'contact':("Let's connect",148,VIOLET,'primary','chat'),
-    'projects-tab':('Projects',86,MINT,'nav','01'),
-    'homelab-tab':('Homelab',90,VIOLET,'nav','02'),
-    'arcade-tab':('Arcade',78,BLUE,'nav','03'),
+    'projects-tab':('Projects',90,MINT,'nav','01'),
+    'homelab-tab':('Homelab',94,VIOLET,'nav','02'),
+    'arcade-tab':('Arcade',84,BLUE,'nav','03'),
     'dashboard':('Dashboard',140,MINT,'primary','play'),
     'quick-start':('Quick start',140,VIOLET,'primary','bolt'),
     'field-guide':('Field guide',140,PINK,'primary','book'),
@@ -40,10 +43,10 @@ GROUPS={
     'radar':[('snapshot','./profile/public-pulse.md'),('workflow','https://github.com/PKHarsimran/PKHarsimran/actions/workflows/profile-lab.yml')],
     'footer':[('contact','https://www.linkedin.com/in/harsimransidhu/'),('back-top-tab','#user-content-mission-control')],
 }
-COMPACT={'contact','dashboard','quick-start','field-guide','source','source-inspector','source-downloader','snapshot','workflow'}
 ICONS={
     'globe':'<circle cx="0" cy="0" r="8"/><ellipse cx="0" cy="0" rx="3.5" ry="8"/><path d="M-7-3H7M-7 3H7"/>',
     'chat':'<path d="M-8-7H8V5H-2L-7 9V5H-8Z"/><path d="M-4-2H4M-4 1H2"/>',
+    'linkedin':'<rect x="-8" y="-8" width="16" height="16" rx="2"/><path d="M-4-1V5M0 5V-1M0 1C0-2 5-2 5 1V5M-4-4H-3.9"/>',
     'play':'<path d="M-5-8L8 0L-5 8Z"/>',
     'bolt':'<path d="M2-9L-6 2H0L-2 9L7-3H1Z"/>',
     'book':'<path d="M0-6C-4-9-8-8-9-7V7C-5 5-2 6 0 8C2 6 5 5 9 7V-7C5-9 2-8 0-6ZM0-6V8"/>',
@@ -55,6 +58,20 @@ ICONS={
 }
 
 
+@lru_cache(maxsize=1)
+def font_metrics():
+    metrics=json.loads((ROOT/'fonts/button-metrics.json').read_text(encoding='utf-8'))
+    font_path=ROOT/'fonts/space-grotesk-buttons-600.woff2'
+    if hashlib.sha256(font_path.read_bytes()).hexdigest()!=metrics['font_sha256']:
+        raise ValueError('Button font changed; regenerate its metrics with subset_profile_fonts.write_button_metrics()')
+    return metrics
+
+
+def text_width(value,size):
+    metrics=font_metrics()
+    return sum(metrics['advances'][character] for character in value)*size/metrics['units_per_em']
+
+
 def button(name):
     label,width,color,variant,icon=BUTTONS[name]
     height=44
@@ -62,31 +79,43 @@ def button(name):
     foreground='#0D1117' if variant=='primary' else '#EFF4FC'
     border=color if variant=='primary' else '#34445C'
     icon_color=foreground if variant=='primary' else color
-    icon_x=16 if variant=='nav' else 20 if name in COMPACT else 22
-    label_x=32 if variant=='nav' else 40 if name in COMPACT else 43
-    label_size=13 if variant=='nav' else 14 if name in COMPACT else 15
-    p=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">',f'<title>{escape(label)}</title><rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{9 if variant=="nav" else 11}" fill="{fill}" stroke="{border}"/>']
+    numbered=icon in ('01','02','03')
+    label_size=12.5 if variant=='nav' else 14
+    leading_width=text_width(icon,10) if numbered else 16
+    content_width=leading_width+8+text_width(label,label_size)
+    inset=(width-content_width)/2
+    if inset<10:
+        raise ValueError(f'Button {name!r} needs at least 10px of side padding; got {inset:.2f}px')
+    icon_x=inset+leading_width/2
+    label_x=inset+leading_width+8
+    p=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">',f'<title>{escape(label)}</title><rect x="1" y="1" width="{width-2}" height="{height-2}" rx="12" fill="{fill}" stroke="{border}"/>']
     if variant=='primary':
         delay=-(sum(map(ord,name))%7)
-        p += [f'<defs><clipPath id="button-surface"><rect x="1" y="1" width="{width-2}" height="42" rx="11"/></clipPath><linearGradient id="button-glint"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient></defs>',
+        p += [f'<defs><clipPath id="button-surface"><rect x="1" y="1" width="{width-2}" height="42" rx="12"/></clipPath><linearGradient id="button-glint"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient></defs>',
               '<style>.cta-icon{animation:invite 9s ease-in-out infinite}.cta-glint{opacity:0;animation:cta-glint 16s ease-in-out infinite}@keyframes invite{0%,75%,100%{transform:translateX(0)}82%,91%{transform:translateX(2px)}86%{transform:translateX(0)}}@keyframes cta-glint{0%,72%{opacity:0;transform:translateX(0)}74%{opacity:.9}91%{opacity:.9;transform:translateX(var(--travel))}94%,100%{opacity:0;transform:translateX(var(--travel))}}@media(prefers-reduced-motion:reduce){.cta-icon,.cta-glint{animation:none}.cta-glint{display:none}}</style>',
               f'<g clip-path="url(#button-surface)"><path class="cta-glint" style="--travel:{width+70}px;animation-delay:{delay}s" d="M-55 0H-20L-40 44H-75Z" fill="url(#button-glint)"/></g>']
         p += [f'<path d="M13 2H{width-13}" stroke="#FFFFFF" stroke-opacity=".35"/>']
-    if icon in ('01','02','03'):
-        p += [f'<text x="10" y="26" font-family="Consolas,monospace" font-size="11" fill="{icon_color}">{icon}</text>']
     else:
-        p += [f'<g class="{"cta-icon" if variant=="primary" else "icon"}"><g transform="translate({icon_x} {height/2}) scale({.75 if variant=="nav" else .8})" fill="none" stroke="{icon_color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g></g>']
-    p += [f'<text x="{label_x}" y="{height/2+5}" font-family="Segoe UI,Arial,sans-serif" font-size="{label_size}" font-weight="600" fill="{foreground}">{escape(label)}</text>','</svg>\n']
+        p += [f'<path d="M13 2H{width-13}" stroke="#FFFFFF" stroke-opacity=".06"/>']
+    if numbered:
+        p += [f'<text x="{inset:.2f}" y="26" font-size="10" fill="{icon_color}">{icon}</text>']
+    else:
+        p += [f'<g class="{"cta-icon" if variant=="primary" else "icon"}"><g transform="translate({icon_x:.2f} {height/2}) scale({.75 if variant=="nav" else .8})" fill="none" stroke="{icon_color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g></g>']
+    p += [f'<text id="button-label" x="{label_x:.2f}" y="{height/2+(4.5 if variant=="nav" else 5)}" font-size="{label_size}" font-weight="600" fill="{foreground}">{escape(label)}</text>','</svg>\n']
     return apply_theme(''.join(p),'button')
 
 
 def group(name):
     align='center' if name in ('hero','navigation','footer') else 'left'
     links=[]
+    if name in ('hero','navigation'):
+        row_width=sum(BUTTONS[asset][1] for asset,_ in GROUPS[name])+4*(len(GROUPS[name])-1)
+        if row_width>276:
+            raise ValueError(f'Button row {name!r} exceeds the mobile width budget: {row_width}px')
     for asset,url in GROUPS[name]:
         label,width,_,variant,_=BUTTONS[asset]
         height=44
-        links.append(f'  <a href="{escape(url,quote=True)}"><img src="./profile/buttons/{asset}.svg?v=compact-1" alt="{escape(label)}" width="{width}" height="{height}" align="middle" /></a>')
+        links.append(f'  <a href="{escape(url,quote=True)}"><img src="./profile/buttons/{asset}.svg?v=button-fit-2" alt="{escape(label)}" width="{width}" height="{height}" align="middle" /></a>')
     return '<p align="'+align+'">\n'+'\n'.join(links)+'\n</p>'
 
 

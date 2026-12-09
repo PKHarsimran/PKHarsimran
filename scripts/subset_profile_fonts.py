@@ -41,12 +41,24 @@ def prepare(url,name,characters,weight=None):
     return {'family':family,'source':url,'source_sha256':hashlib.sha256(raw).hexdigest(),'subset_sha256':hashlib.sha256((OUT/name).read_bytes()).hexdigest()}
 
 
+def write_button_metrics():
+    path=OUT/'space-grotesk-buttons-600.woff2'
+    font=TTFont(path)
+    metrics={
+        'font_sha256':hashlib.sha256(path.read_bytes()).hexdigest(),
+        'units_per_em':font['head'].unitsPerEm,
+        'advances':{chr(codepoint):font['hmtx'][glyph][0] for codepoint,glyph in font.getBestCmap().items()},
+    }
+    (OUT/'button-metrics.json').write_text(json.dumps(metrics,indent=2,sort_keys=True)+'\n',encoding='utf-8')
+
+
 if __name__=='__main__':
     OUT.mkdir(exist_ok=True)
     chars=''.join(chr(c) for c in range(32,127))+'·—–“”‘’→↗↑…'
     sources={}
     sources['space-grotesk-700.woff2']=prepare(BASE+'spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf','space-grotesk-700.woff2',chars,700)
     sources['space-grotesk-buttons-600.woff2']=prepare(BASE+'spacegrotesk/SpaceGrotesk%5Bwght%5D.ttf','space-grotesk-buttons-600.woff2',chars,600)
+    write_button_metrics()
     sources['chakra-petch-name-700.woff2']=prepare(BASE+'chakrapetch/ChakraPetch-Bold.ttf','chakra-petch-name-700.woff2',chars)
     sources['ibm-plex-mono-500.woff2']=prepare(BASE+'ibmplexmono/IBMPlexMono-Medium.ttf','ibm-plex-mono-500.woff2',chars)
     # VHS/fontconfig reads TrueType; derive the exact same renamed subset.

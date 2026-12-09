@@ -13,16 +13,16 @@
 
 <!-- buttons:hero:start -->
 <p align="center">
-  <a href="https://harsim.ca"><img src="./profile/buttons/website.svg?v=compact-1" alt="Visit website" width="140" height="44" align="middle" /></a>
-  <a href="https://www.linkedin.com/in/harsimransidhu/"><img src="./profile/buttons/linkedin.svg?v=compact-1" alt="LinkedIn" width="124" height="44" align="middle" /></a>
+  <a href="https://harsim.ca"><img src="./profile/buttons/website.svg?v=button-fit-2" alt="Visit website" width="144" height="44" align="middle" /></a>
+  <a href="https://www.linkedin.com/in/harsimransidhu/"><img src="./profile/buttons/linkedin.svg?v=button-fit-2" alt="LinkedIn" width="124" height="44" align="middle" /></a>
 </p>
 <!-- buttons:hero:end -->
 
 <!-- buttons:navigation:start -->
 <p align="center">
-  <a href="#user-content-selected-builds"><img src="./profile/buttons/projects-tab.svg?v=compact-1" alt="Projects" width="86" height="44" align="middle" /></a>
-  <a href="#user-content-inside-the-lab"><img src="./profile/buttons/homelab-tab.svg?v=compact-1" alt="Homelab" width="90" height="44" align="middle" /></a>
-  <a href="#user-content-after-hours-the-arcade"><img src="./profile/buttons/arcade-tab.svg?v=compact-1" alt="Arcade" width="78" height="44" align="middle" /></a>
+  <a href="#user-content-selected-builds"><img src="./profile/buttons/projects-tab.svg?v=button-fit-2" alt="Projects" width="90" height="44" align="middle" /></a>
+  <a href="#user-content-inside-the-lab"><img src="./profile/buttons/homelab-tab.svg?v=button-fit-2" alt="Homelab" width="94" height="44" align="middle" /></a>
+  <a href="#user-content-after-hours-the-arcade"><img src="./profile/buttons/arcade-tab.svg?v=button-fit-2" alt="Arcade" width="84" height="44" align="middle" /></a>
 </p>
 <!-- buttons:navigation:end -->
 
@@ -77,8 +77,8 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 
 <!-- buttons:swift:start -->
 <p align="left">
-  <a href="https://harsim.ca/SwiftIOC-Automated-Threat-Intelligence-Collector/"><img src="./profile/buttons/dashboard.svg?v=compact-1" alt="Dashboard" width="140" height="44" align="middle" /></a>
-  <a href="https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector"><img src="./profile/buttons/source.svg?v=compact-1" alt="View source" width="134" height="44" align="middle" /></a>
+  <a href="https://harsim.ca/SwiftIOC-Automated-Threat-Intelligence-Collector/"><img src="./profile/buttons/dashboard.svg?v=button-fit-2" alt="Dashboard" width="140" height="44" align="middle" /></a>
+  <a href="https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector"><img src="./profile/buttons/source.svg?v=button-fit-2" alt="View source" width="134" height="44" align="middle" /></a>
 </p>
 <!-- buttons:swift:end -->
 
@@ -127,8 +127,8 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 
 <!-- buttons:inspector:start -->
 <p align="left">
-  <a href="https://github.com/PKHarsimran/IOC-Inspector#-quick-start"><img src="./profile/buttons/quick-start.svg?v=compact-1" alt="Quick start" width="140" height="44" align="middle" /></a>
-  <a href="https://github.com/PKHarsimran/IOC-Inspector"><img src="./profile/buttons/source-inspector.svg?v=compact-1" alt="View source" width="134" height="44" align="middle" /></a>
+  <a href="https://github.com/PKHarsimran/IOC-Inspector#-quick-start"><img src="./profile/buttons/quick-start.svg?v=button-fit-2" alt="Quick start" width="140" height="44" align="middle" /></a>
+  <a href="https://github.com/PKHarsimran/IOC-Inspector"><img src="./profile/buttons/source-inspector.svg?v=button-fit-2" alt="View source" width="134" height="44" align="middle" /></a>
 </p>
 <!-- buttons:inspector:end -->
 
@@ -191,8 +191,8 @@ A harmless training PDF, a few hidden clues, and the real scanner. What can you 
 
 <!-- buttons:downloader:start -->
 <p align="left">
-  <a href="https://github.com/PKHarsimran/website-downloader/wiki"><img src="./profile/buttons/field-guide.svg?v=compact-1" alt="Field guide" width="140" height="44" align="middle" /></a>
-  <a href="https://github.com/PKHarsimran/website-downloader"><img src="./profile/buttons/source-downloader.svg?v=compact-1" alt="View source" width="134" height="44" align="middle" /></a>
+  <a href="https://github.com/PKHarsimran/website-downloader/wiki"><img src="./profile/buttons/field-guide.svg?v=button-fit-2" alt="Field guide" width="140" height="44" align="middle" /></a>
+  <a href="https://github.com/PKHarsimran/website-downloader"><img src="./profile/buttons/source-downloader.svg?v=button-fit-2" alt="View source" width="134" height="44" align="middle" /></a>
 </p>
 <!-- buttons:downloader:end -->
 
@@ -256,7 +256,7 @@ My **Zima homelab** is where side projects become everyday tools. **Docker Compo
 
 <!-- buttons:containers:start -->
 <p align="left">
-  <a href="https://hub.docker.com/u/pkvirus"><img src="./profile/buttons/docker.svg?v=compact-1" alt="Container images" width="188" height="44" align="middle" /></a>
+  <a href="https://hub.docker.com/u/pkvirus"><img src="./profile/buttons/docker.svg?v=button-fit-2" alt="Container images" width="188" height="44" align="middle" /></a>
 </p>
 <!-- buttons:containers:end -->
 
@@ -278,7 +278,7 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 
 <!-- buttons:live-lab:start -->
 <p align="left">
-  <a href="https://harsim.ca/lab/"><img src="./profile/buttons/live-lab.svg?v=compact-1" alt="Enter live lab" width="176" height="44" align="middle" /></a>
+  <a href="https://harsim.ca/lab/"><img src="./profile/buttons/live-lab.svg?v=button-fit-2" alt="Enter live lab" width="176" height="44" align="middle" /></a>
 </p>
 <!-- buttons:live-lab:end -->
 
@@ -389,8 +389,8 @@ Snapshots: **2026-12-07 22:54:25** → **2026-12-08 21:23:29** UTC. Comparing th
 
 <!-- buttons:radar:start -->
 <p align="left">
-  <a href="./profile/public-pulse.md"><img src="./profile/buttons/snapshot.svg?v=compact-1" alt="Snapshot" width="140" height="44" align="middle" /></a>
-  <a href="https://github.com/PKHarsimran/PKHarsimran/actions/workflows/profile-lab.yml"><img src="./profile/buttons/workflow.svg?v=compact-1" alt="Workflow" width="134" height="44" align="middle" /></a>
+  <a href="./profile/public-pulse.md"><img src="./profile/buttons/snapshot.svg?v=button-fit-2" alt="Snapshot" width="140" height="44" align="middle" /></a>
+  <a href="https://github.com/PKHarsimran/PKHarsimran/actions/workflows/profile-lab.yml"><img src="./profile/buttons/workflow.svg?v=button-fit-2" alt="Workflow" width="134" height="44" align="middle" /></a>
 </p>
 <!-- buttons:radar:end -->
 
@@ -446,8 +446,8 @@ GitHub Actions refresh the public project signals and daily puzzle. Case files a
 
 <!-- buttons:footer:start -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/harsimransidhu/"><img src="./profile/buttons/contact.svg?v=compact-1" alt="Let&#x27;s connect" width="148" height="44" align="middle" /></a>
-  <a href="#user-content-mission-control"><img src="./profile/buttons/back-top-tab.svg?v=compact-1" alt="Back to top" width="116" height="44" align="middle" /></a>
+  <a href="https://www.linkedin.com/in/harsimransidhu/"><img src="./profile/buttons/contact.svg?v=button-fit-2" alt="Let&#x27;s connect" width="148" height="44" align="middle" /></a>
+  <a href="#user-content-mission-control"><img src="./profile/buttons/back-top-tab.svg?v=button-fit-2" alt="Back to top" width="116" height="44" align="middle" /></a>
 </p>
 <!-- buttons:footer:end -->
 
