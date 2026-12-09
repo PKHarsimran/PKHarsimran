@@ -14,12 +14,12 @@ MINT,VIOLET,PINK,BLUE='#43E6C5','#A995FF','#F36BAA','#69B9FF'
 
 # label, width, accent, treatment, icon
 BUTTONS={
-    'website':('Visit website',144,MINT,'primary','globe'),
-    'linkedin':('LinkedIn',124,VIOLET,'secondary','linkedin'),
+    'website':('Visit website',136,MINT,'primary','globe'),
+    'linkedin':('LinkedIn',136,VIOLET,'secondary','linkedin'),
     'contact':("Let's connect",148,VIOLET,'primary','chat'),
-    'projects-tab':('Projects',90,MINT,'nav','01'),
-    'homelab-tab':('Homelab',94,VIOLET,'nav','02'),
-    'arcade-tab':('Arcade',84,BLUE,'nav','03'),
+    'projects-tab':('Projects',91,MINT,'nav','folder'),
+    'homelab-tab':('Homelab',94,VIOLET,'nav','server'),
+    'arcade-tab':('Arcade',83,BLUE,'nav','gamepad'),
     'dashboard':('Dashboard',140,MINT,'primary','play'),
     'quick-start':('Quick start',140,VIOLET,'primary','bolt'),
     'field-guide':('Field guide',140,PINK,'primary','book'),
@@ -55,6 +55,9 @@ ICONS={
     'flow':'<rect x="-3" y="-9" width="6" height="5" rx="1"/><rect x="-10" y="4" width="6" height="5" rx="1"/><rect x="4" y="4" width="6" height="5" rx="1"/><path d="M0-4V0M-7 4V0H7V4"/>',
     'cube':'<path d="M0-9L8-4V5L0 10L-8 5V-4ZM-8-4L0 1L8-4M0 1V10M-4-6L4-1"/>',
     'up':'<path d="M-6 0L0-6L6 0M0-6V7"/>',
+    'folder':'<path d="M-8-5H-2L0-3H8V7H-8Z"/>',
+    'server':'<rect x="-7" y="-8" width="14" height="6" rx="1.4"/><rect x="-7" y="2" width="14" height="6" rx="1.4"/><path d="M-4-5H-3M1-5H4M-4 5H-3M1 5H4"/>',
+    'gamepad':'<path d="M-4-5H4Q7-5 8 5Q8 8 5 6L3 4H-3L-5 6Q-8 8-8 5Q-7-5-4-5ZM-4-1V3M-6 1H-2M3 0H3.01M5 2H5.01"/>',
 }
 
 
@@ -72,35 +75,45 @@ def text_width(value,size):
     return sum(metrics['advances'][character] for character in value)*size/metrics['units_per_em']
 
 
+def button_height(name):
+    return 48 if name in ('website','linkedin') else 44
+
+
+def shade(color,factor):
+    return '#'+''.join(f'{round(int(color[i:i+2],16)*factor):02X}' for i in (1,3,5))
+
+
 def button(name):
     label,width,color,variant,icon=BUTTONS[name]
-    height=44
-    fill=color if variant=='primary' else '#121A26'
+    height=button_height(name)
+    radius=14 if height==48 else 10 if variant=='nav' else 12
     foreground='#0D1117' if variant=='primary' else '#EFF4FC'
-    border=color if variant=='primary' else '#34445C'
+    border=color
     icon_color=foreground if variant=='primary' else color
-    numbered=icon in ('01','02','03')
-    label_size=12.5 if variant=='nav' else 14
-    leading_width=text_width(icon,10) if numbered else 16
-    content_width=leading_width+8+text_width(label,label_size)
+    label_size=13 if variant=='nav' else 14
+    leading_width=12 if variant=='nav' else 16
+    gap=6 if variant=='nav' else 8
+    content_width=leading_width+gap+text_width(label,label_size)
     inset=(width-content_width)/2
     if inset<10:
         raise ValueError(f'Button {name!r} needs at least 10px of side padding; got {inset:.2f}px')
     icon_x=inset+leading_width/2
-    label_x=inset+leading_width+8
-    p=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">',f'<title>{escape(label)}</title><rect x="1" y="1" width="{width-2}" height="{height-2}" rx="12" fill="{fill}" stroke="{border}"/>']
+    label_x=inset+leading_width+gap
+    top,bottom=(color,shade(color,.9)) if variant=='primary' else ('#1C293B','#101824')
+    p=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{escape(label)}">',f'<title>{escape(label)}</title>',
+       f'<defs><linearGradient id="button-fill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="{top}"/><stop offset="1" stop-color="{bottom}"/></linearGradient></defs>',
+       f'<rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{radius}" fill="url(#button-fill)" stroke="{border}" stroke-opacity="{1 if variant=="primary" else .4}"/>']
     if variant=='primary':
         delay=-(sum(map(ord,name))%7)
-        p += [f'<defs><clipPath id="button-surface"><rect x="1" y="1" width="{width-2}" height="42" rx="12"/></clipPath><linearGradient id="button-glint"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient></defs>',
+        p += [f'<defs><clipPath id="button-surface"><rect x="1" y="1" width="{width-2}" height="{height-2}" rx="{radius}"/></clipPath><linearGradient id="button-glint"><stop stop-color="#FFF" stop-opacity="0"/><stop offset=".5" stop-color="#FFF" stop-opacity=".28"/><stop offset="1" stop-color="#FFF" stop-opacity="0"/></linearGradient></defs>',
               '<style>.cta-icon{animation:invite 9s ease-in-out infinite}.cta-glint{opacity:0;animation:cta-glint 16s ease-in-out infinite}@keyframes invite{0%,75%,100%{transform:translateX(0)}82%,91%{transform:translateX(2px)}86%{transform:translateX(0)}}@keyframes cta-glint{0%,72%{opacity:0;transform:translateX(0)}74%{opacity:.9}91%{opacity:.9;transform:translateX(var(--travel))}94%,100%{opacity:0;transform:translateX(var(--travel))}}@media(prefers-reduced-motion:reduce){.cta-icon,.cta-glint{animation:none}.cta-glint{display:none}}</style>',
-              f'<g clip-path="url(#button-surface)"><path class="cta-glint" style="--travel:{width+70}px;animation-delay:{delay}s" d="M-55 0H-20L-40 44H-75Z" fill="url(#button-glint)"/></g>']
+              f'<g clip-path="url(#button-surface)"><path class="cta-glint" style="--travel:{width+70}px;animation-delay:{delay}s" d="M-55 0H-20L-40 {height}H-75Z" fill="url(#button-glint)"/></g>']
         p += [f'<path d="M13 2H{width-13}" stroke="#FFFFFF" stroke-opacity=".35"/>']
     else:
         p += [f'<path d="M13 2H{width-13}" stroke="#FFFFFF" stroke-opacity=".06"/>']
-    if numbered:
-        p += [f'<text x="{inset:.2f}" y="26" font-size="10" fill="{icon_color}">{icon}</text>']
-    else:
-        p += [f'<g class="{"cta-icon" if variant=="primary" else "icon"}"><g transform="translate({icon_x:.2f} {height/2}) scale({.75 if variant=="nav" else .8})" fill="none" stroke="{icon_color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g></g>']
+    if variant=='nav':
+        p += [f'<circle cx="{icon_x:.2f}" cy="{height/2}" r="9" fill="{color}" fill-opacity=".08"/>']
+    p += [f'<g class="{"cta-icon" if variant=="primary" else "icon"}"><g transform="translate({icon_x:.2f} {height/2}) scale({.7 if variant=="nav" else .8})" fill="none" stroke="{icon_color}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[icon]}</g></g>']
     p += [f'<text id="button-label" x="{label_x:.2f}" y="{height/2+(4.5 if variant=="nav" else 5)}" font-size="{label_size}" font-weight="600" fill="{foreground}">{escape(label)}</text>','</svg>\n']
     return apply_theme(''.join(p),'button')
 
@@ -114,8 +127,8 @@ def group(name):
             raise ValueError(f'Button row {name!r} exceeds the mobile width budget: {row_width}px')
     for asset,url in GROUPS[name]:
         label,width,_,variant,_=BUTTONS[asset]
-        height=44
-        links.append(f'  <a href="{escape(url,quote=True)}"><img src="./profile/buttons/{asset}.svg?v=button-fit-2" alt="{escape(label)}" width="{width}" height="{height}" align="middle" /></a>')
+        height=button_height(asset)
+        links.append(f'  <a href="{escape(url,quote=True)}"><img src="./profile/buttons/{asset}.svg?v=button-deck-3" alt="{escape(label)}" width="{width}" height="{height}" align="middle" /></a>')
     return '<p align="'+align+'">\n'+'\n'.join(links)+'\n</p>'
 
 
