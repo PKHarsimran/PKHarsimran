@@ -10,6 +10,6 @@
 <g transform="translate(40 40)" fill="none" stroke="#43E6C5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-11 7Q-4-12 2 0T12-7" /><circle cx="-11" cy="7" r="2" /><circle cx="2" cy="0" r="2" /><circle cx="12" cy="-7" r="2" /></g>
 <text x="80" y="34" font-size="24" font-weight="700" fill="#EFF4FC" font-family="ProfileDisplay,Segoe UI,Arial,sans-serif" letter-spacing="-.3">Pull the thread</text>
 <text x="80" y="60" font-size="18" fill="#B8C6DB">One curiosity. Four builds. Follow the connections.</text>
-<g class="drawer-cue" fill="#43E6C5">
-<circle cx="963" cy="40" r="1.8" /><circle cx="970" cy="40" r="1.8" /><circle cx="977" cy="40" r="1.8" />
-</g></svg>
+<text x="868" y="45" font-family="ProfileMono,Consolas,monospace" font-size="13" fill="#43E6C5" font-weight="500">EXPLORE</text>
+<g class="drawer-cue" transform="translate(966 40)" fill="none" stroke="#43E6C5" stroke-linecap="round" stroke-linejoin="round">
+<circle r="16" stroke-opacity=".45" /><path d="M-5-2L0 3L5-2" stroke-width="1.7" /></g></svg>

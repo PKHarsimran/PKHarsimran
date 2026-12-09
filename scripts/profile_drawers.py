@@ -42,7 +42,7 @@ ICONS = {
 
 def summary(name):
     title, hint, _ = DRAWERS[name]
-    version = '?v=drawer-polish-3'
+    version = '?v=drawer-explore-4'
     # Keep whitespace out of the inline picture so the native marker has room.
     return ('<summary><picture>'
             f'<source media="(max-width: 600px)" srcset="./profile/drawers/{name}-mobile.svg{version}">'
@@ -52,7 +52,7 @@ def summary(name):
 
 def render(name, mobile=False):
     title, hint, color = DRAWERS[name]
-    w, h = (600, 100) if mobile else (1000, 80)
+    w, h = (600, 112) if mobile else (1000, 80)
     cy, tx = h // 2, 80
     p = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="drawer-title" font-family="Segoe UI,Arial,sans-serif">',
          f'<title id="drawer-title">{escape(title+": "+hint)}</title>',
@@ -64,10 +64,12 @@ def render(name, mobile=False):
          f'<circle cx="40" cy="{cy}" r="24" fill="{color}" fill-opacity=".08"/>',
          f'<g transform="translate(40 {cy})"><circle class="drawer-orbit" r="20" fill="none" stroke="{color}" stroke-opacity=".35" stroke-width="1" stroke-dasharray="13 113"/></g>',
          f'<g transform="translate(40 {cy})" fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</g>',
-         f'<text x="{tx}" y="{40 if mobile else 34}" font-size="{30 if mobile else 24}" font-weight="700" fill="#EFF4FC">{escape(title)}</text>']
-    p.append(f'<text x="{tx}" y="{78 if mobile else 60}" font-size="{24 if mobile else 18}" fill="#B8C6DB">{escape(MOBILE_HINTS[name] if mobile else hint)}</text>')
-    p += [f'<g class="drawer-cue" fill="{color}">',
-          ''.join(f'<circle cx="{w-30+offset}" cy="{cy}" r="1.8"/>' for offset in (-7,0,7)), '</g></svg>']
+         f'<text x="{tx}" y="{44 if mobile else 34}" font-size="{34 if mobile else 24}" font-weight="700" fill="#EFF4FC">{escape(title)}</text>']
+    p.append(f'<text x="{tx}" y="{85 if mobile else 60}" font-size="{28 if mobile else 18}" fill="#B8C6DB">{escape(MOBILE_HINTS[name] if mobile else hint)}</text>')
+    if not mobile:
+        p.append(f'<text x="{w-132}" y="{cy+5}" font-family="Consolas,monospace" font-size="13" fill="{color}">EXPLORE</text>')
+    p += [f'<g class="drawer-cue" transform="translate({w-34} {cy})" fill="none" stroke="{color}" stroke-linecap="round" stroke-linejoin="round">',
+          '<circle r="16" stroke-opacity=".45"/><path d="M-5-2L0 3L5-2" stroke-width="1.7"/></g></svg>']
     return apply_theme('\n'.join(p))
 
 

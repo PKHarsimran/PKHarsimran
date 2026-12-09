@@ -8,6 +8,7 @@ from profile_mascot import portrait
 from profile_theme import apply_theme
 from profile_thread import thread_story
 from profile_drawers import DRAWERS, render as drawer
+from profile_toolkit import toolkit
 
 
 def assets():
@@ -17,6 +18,7 @@ def assets():
         result['studio-orbit-hero'+suffix+'.svg'] = apply_theme(hero_finish(animate_profile(hero(mobile), 'hero', mobile), mobile))
         result['pixel-portal'+suffix+'.svg'] = portal(mobile)
         result['curiosity-thread'+suffix+'.svg'] = thread_story(mobile)
+        result['mission-toolkit-icons'+suffix+'.svg'] = toolkit(mobile)
         result['studio-guestbook-motion'+suffix+'.svg'] = apply_theme(outro(mobile))
         for name in DRAWERS:
             result['drawers/'+name+suffix+'.svg'] = drawer(name,mobile)

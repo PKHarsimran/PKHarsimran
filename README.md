@@ -28,12 +28,12 @@
 
 </div>
 
-I work in **cybersecurity** and build tools that make investigations clearer and repetitive work shorter. Off the clock, I connect the dots in my **Zima homelab**. The robot has other plans. 🛠️
+I work in **cybersecurity** and build **Python tools** for clearer investigations and less repetitive work. My **Zima homelab** is where I connect, automate, and learn. Hacker Bender supervises. Allegedly. 🛠️
 
-<p><sub>Quick routes: <a href="./FIELD-GUIDE.md">Field guide</a> · <a href="#user-content-toolkit">Toolkit</a></sub></p>
+<p><sub>Take a shortcut: <a href="./FIELD-GUIDE.md">Field guide</a> · <a href="#user-content-toolkit">Toolkit</a></sub></p>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/thread-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/thread.svg?v=drawer-polish-3" alt="Pull the thread: One curiosity. Four builds. Follow the connections." width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/thread-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/thread.svg?v=drawer-explore-4" alt="Pull the thread: One curiosity. Four builds. Follow the connections." width="92%" align="middle"></picture></summary>
 <br>
 
 <p>
@@ -56,11 +56,7 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 
 ## Selected builds
 
-| Mission | Tool |
-| :--- | :--- |
-| Trace an IOC | [SwiftIOC](#user-content-01--swiftioc) |
-| Inspect a file | [IOC Inspector](#user-content-02--ioc-inspector) |
-| Save a page | [Downloader](#user-content-03--website-downloader) |
+Three builds for the curious: **follow a signal**, **inspect a document**, or **take a useful page offline**. Open a desk below to see the evidence and demos.
 
 ### 01 / SwiftIOC
 
@@ -73,7 +69,7 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 </a>
 </p>
 
-**Follow an indicator back to its source.** A Python pipeline collects threat feeds and vulnerability reports; the dashboard keeps their evidence in view.
+Collect threat feeds and vulnerability reports with a Python pipeline. **Follow indicators back to their source evidence** in the dashboard.
 
 <!-- buttons:swift:start -->
 <p align="left">
@@ -83,7 +79,7 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 <!-- buttons:swift:end -->
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/evidence-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/evidence.svg?v=drawer-polish-3" alt="Evidence desk: Real feed snapshot + a 12-second walkthrough" width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/evidence-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/evidence.svg?v=drawer-explore-4" alt="Evidence desk: Real feed snapshot + a 12-second walkthrough" width="92%" align="middle"></picture></summary>
 <br>
 
 <p>
@@ -123,7 +119,7 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 </a>
 </p>
 
-**Find the clues in a suspicious document.** Inspect PDFs and Office files, extract IOCs, and export a readable report. Optional threat enrichment adds context.
+Extract IOCs from PDFs and Office files, inspect the findings, and **export readable reports**. Optional threat enrichment adds context when you need it.
 
 <!-- buttons:inspector:start -->
 <p align="left">
@@ -133,7 +129,7 @@ I work in **cybersecurity** and build tools that make investigations clearer and
 <!-- buttons:inspector:end -->
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/case-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/case.svg?v=drawer-polish-3" alt="Case desk: Weekly case + a three-chapter CLI replay" width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/case-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/case.svg?v=drawer-explore-4" alt="Case desk: Weekly case + a three-chapter CLI replay" width="92%" align="middle"></picture></summary>
 <br>
 
 A harmless training PDF, a few hidden clues, and the real scanner. What can you spot?
@@ -187,7 +183,7 @@ A harmless training PDF, a few hidden clues, and the real scanner. What can you 
 </a>
 </p>
 
-**Take a little piece of the web offline.** Save pages and assets with working local links. Add Playwright rendering when a page needs JavaScript.
+Keep pages, assets, and **working local links** together in an offline archive. Add Playwright rendering for pages that need JavaScript.
 
 <!-- buttons:downloader:start -->
 <p align="left">
@@ -197,7 +193,7 @@ A harmless training PDF, a few hidden clues, and the real scanner. What can you 
 <!-- buttons:downloader:end -->
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/offline-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/offline.svg?v=drawer-polish-3" alt="Offline field trip: One site. No server. A real CLI demo." width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/offline-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/offline.svg?v=drawer-explore-4" alt="Offline field trip: One site. No server. A real CLI demo." width="92%" align="middle"></picture></summary>
 <br>
 
 <p>
@@ -229,7 +225,7 @@ My **Zima homelab** is where side projects become everyday tools. **Docker Compo
 <p><sub>Curated services, illustrated handoffs · <a href="./profile/lab-services.json">Public manifest</a></sub></p>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/crew-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/crew.svg?v=drawer-polish-3" alt="Meet the service crew: Media, libraries, dashboards &amp; monitoring" width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/crew-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/crew.svg?v=drawer-explore-4" alt="Meet the service crew: Media, libraries, dashboards &amp; monitoring" width="92%" align="middle"></picture></summary>
 <br>
 
 | Area | Services |
@@ -243,14 +239,14 @@ My **Zima homelab** is where side projects become everyday tools. **Docker Compo
 
 </details>
 
-**Next checkpoint:** turn the lab lessons into a **modular Compose starter kit** that someone else can bring online by following the docs. ⚙️
+**Next checkpoint:** a **modular Compose starter kit**, with setup docs that help someone else bring it online. ⚙️
 
 ## Toolkit
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./profile/mission-toolkit-icons-mobile.svg">
-  <img src="./profile/mission-toolkit-icons.svg" alt="Code: Python, Bash, C++. Security: Splunk, Cortex XDR, Kibana, F5 BIG-IP. Infrastructure: Docker, Ansible, Raspberry Pi. Observability: Grafana, InfluxDB, MQTT." width="100%">
+  <source media="(max-width: 600px)" srcset="./profile/mission-toolkit-icons-mobile.svg?v=toolkit-cards-2">
+  <img src="./profile/mission-toolkit-icons.svg?v=toolkit-cards-2" alt="Code: Python, Bash, C++. Security: Splunk, Cortex XDR, Kibana, F5 BIG-IP. Infrastructure: Docker, Ansible, Raspberry Pi. Observability: Grafana, InfluxDB, MQTT." width="100%">
 </picture>
 </p>
 
@@ -265,7 +261,7 @@ My **Zima homelab** is where side projects become everyday tools. **Docker Compo
 
 ## After hours: the arcade
 
-The tools do useful work. Hacker Bender handles the side quests. Crack today’s code, or find the secret terminal.
+Hacker Bender is off the clock. **You have side quests.** Find the secret terminal, crack today’s code, or release the snake.
 
 <p>
 <a href="https://harsim.ca/lab/">
@@ -295,7 +291,7 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 
 <!-- arcade-lab:start -->
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/heist-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/heist.svg?v=drawer-polish-3" alt="Today&#x27;s Signal Heist: Three clues. One code. A creature to uncover." width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/heist-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/heist.svg?v=drawer-explore-4" alt="Today&#x27;s Signal Heist: Three clues. One code. A creature to uncover." width="92%" align="middle"></picture></summary>
 <br>
 
 <p>
@@ -359,7 +355,7 @@ Snapshots: **2026-12-09 14:00:20** → **2026-12-09 14:41:51** UTC. Comparing th
 <!-- arcade-lab:end -->
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/snake-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/snake.svg?v=drawer-polish-3" alt="Release the snake: A bonus lap around the contribution grid" width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/snake-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/snake.svg?v=drawer-explore-4" alt="Release the snake: A bonus lap around the contribution grid" width="92%" align="middle"></picture></summary>
 <br>
 
 <p>
@@ -372,7 +368,7 @@ Snapshots: **2026-12-09 14:00:20** → **2026-12-09 14:41:51** UTC. Comparing th
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/radar-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/radar.svg?v=drawer-polish-3" alt="Project radar: Build checks, releases &amp; collectible patches" width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/radar-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/radar.svg?v=drawer-explore-4" alt="Project radar: Build checks, releases &amp; collectible patches" width="92%" align="middle"></picture></summary>
 <br>
 
 <p>
@@ -411,7 +407,7 @@ Snapshots: **2026-12-09 14:00:20** → **2026-12-09 14:41:51** UTC. Comparing th
 </details>
 
 <details>
-<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/backstage-mobile.svg?v=drawer-polish-3"><img src="./profile/drawers/backstage.svg?v=drawer-polish-3" alt="Behind the curtain: The workflows that keep this profile moving" width="92%" align="middle"></picture></summary>
+<summary><picture><source media="(max-width: 600px)" srcset="./profile/drawers/backstage-mobile.svg?v=drawer-explore-4"><img src="./profile/drawers/backstage.svg?v=drawer-explore-4" alt="Behind the curtain: The workflows that keep this profile moving" width="92%" align="middle"></picture></summary>
 <br>
 
 GitHub Actions refresh the public project signals and daily puzzle. Case files and CLI demos refresh weekly or when their recipes change. The artwork keeps its source snapshots close.

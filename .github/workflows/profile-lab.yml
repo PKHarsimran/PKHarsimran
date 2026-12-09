@@ -18,6 +18,7 @@ on:
       - "scripts/profile_theme.py"
       - "scripts/profile_cinematics.py"
       - "scripts/profile_thread.py"
+      - "scripts/profile_toolkit.py"
       - "scripts/profile_studio.py"
       - "scripts/profile_checkin.py"
       - "scripts/profile_motion.py"

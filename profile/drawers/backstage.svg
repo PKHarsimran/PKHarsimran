@@ -10,6 +10,6 @@
 <g transform="translate(40 40)" fill="none" stroke="#A995FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="-4" y="-12" width="8" height="7" rx="1" /><rect x="-12" y="5" width="8" height="7" rx="1" /><rect x="4" y="5" width="8" height="7" rx="1" /><path d="M0-5V0M-8 5V0H8V5" /></g>
 <text x="80" y="34" font-size="24" font-weight="700" fill="#EFF4FC" font-family="ProfileDisplay,Segoe UI,Arial,sans-serif" letter-spacing="-.3">Behind the curtain</text>
 <text x="80" y="60" font-size="18" fill="#B8C6DB">The workflows that keep this profile moving</text>
-<g class="drawer-cue" fill="#A995FF">
-<circle cx="963" cy="40" r="1.8" /><circle cx="970" cy="40" r="1.8" /><circle cx="977" cy="40" r="1.8" />
-</g></svg>
+<text x="868" y="45" font-family="ProfileMono,Consolas,monospace" font-size="13" fill="#A995FF" font-weight="500">EXPLORE</text>
+<g class="drawer-cue" transform="translate(966 40)" fill="none" stroke="#A995FF" stroke-linecap="round" stroke-linejoin="round">
+<circle r="16" stroke-opacity=".45" /><path d="M-5-2L0 3L5-2" stroke-width="1.7" /></g></svg>

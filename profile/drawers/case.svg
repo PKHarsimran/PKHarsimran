@@ -10,6 +10,6 @@
 <g transform="translate(40 40)" fill="none" stroke="#A995FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M-9-11H3L8-6V-1M3-11V-6H8M-9-11V10H-3" /><circle cx="3" cy="3" r="6" /><path d="M7 7L12 12" /></g>
 <text x="80" y="34" font-size="24" font-weight="700" fill="#EFF4FC" font-family="ProfileDisplay,Segoe UI,Arial,sans-serif" letter-spacing="-.3">Case desk</text>
 <text x="80" y="60" font-size="18" fill="#B8C6DB">Weekly case + a three-chapter CLI replay</text>
-<g class="drawer-cue" fill="#A995FF">
-<circle cx="963" cy="40" r="1.8" /><circle cx="970" cy="40" r="1.8" /><circle cx="977" cy="40" r="1.8" />
-</g></svg>
+<text x="868" y="45" font-family="ProfileMono,Consolas,monospace" font-size="13" fill="#A995FF" font-weight="500">EXPLORE</text>
+<g class="drawer-cue" transform="translate(966 40)" fill="none" stroke="#A995FF" stroke-linecap="round" stroke-linejoin="round">
+<circle r="16" stroke-opacity=".45" /><path d="M-5-2L0 3L5-2" stroke-width="1.7" /></g></svg>
