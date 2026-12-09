@@ -300,35 +300,15 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-3fcfbcf4f055c2da-mobile.svg">
-  <img src="./profile/arcade/heist-3fcfbcf4f055c2da.svg" alt="Signal Heist. Route: A, then C, then B. Gate A: Website Downloader, v2.7.0. Patch version: ones digit. Gate B: Last 30 days / contributions, 258. Take the ones digit. Gate C: Stars / selected 3 projects, 267. Take the ones digit. Choose a three-digit code below." width="100%">
+  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-f418aa8aa49fee65-mobile.svg">
+  <img src="./profile/arcade/heist-f418aa8aa49fee65.svg" alt="Signal Heist. Route: C, then B, then A. Gate A: IOC Inspector, v0.2.0. Minor version: ones digit. Gate B: Days with activity, 367. Take the ones digit. Gate C: Passing checks / selected 3, 3. Take the ones digit. Choose a three-digit code below." width="100%">
 </picture>
 </p>
 
 **Three clues → one code → a tiny creature.** Take each gate’s digit, follow the printed route, and open a code hatch.
 
 <details>
-<summary><strong>🔐 Hatch 01</strong> · <code>078</code></summary>
-<br>
-
-🔓 **Signal recovered.** A → C → B gives **078**.
-
-| Gate | Clue | Digit |
-| --- | --- | ---: |
-| A | Website Downloader: v2.7.0 | 0 |
-| B | Last 30 days / contributions: 258 | 8 |
-| C | Stars / selected 3 projects: 267 | 7 |
-
-**Next side quest:** [Explore Website Downloader](https://github.com/PKHarsimran/website-downloader) — the real tool behind gate A.
-
-<p><img src="./profile/arcade/relic-3fcfbcf4f055c2da.svg" alt="Snapshot relic 3FCFBCF4: Log Sprite, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
-
-[Open your creature art](./profile/arcade/relic-3fcfbcf4f055c2da.svg)
-
-</details>
-
-<details>
-<summary><strong>🔐 Hatch 02</strong> · <code>541</code></summary>
+<summary><strong>🔐 Hatch 01</strong> · <code>509</code></summary>
 <br>
 
 ↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
@@ -336,7 +316,27 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 </details>
 
 <details>
-<summary><strong>🔐 Hatch 03</strong> · <code>215</code></summary>
+<summary><strong>🔐 Hatch 02</strong> · <code>372</code></summary>
+<br>
+
+🔓 **Signal recovered.** C → B → A gives **372**.
+
+| Gate | Clue | Digit |
+| --- | --- | ---: |
+| A | IOC Inspector: v0.2.0 | 2 |
+| B | Days with activity: 367 | 7 |
+| C | Passing checks / selected 3: 3 | 3 |
+
+**Next side quest:** [Explore IOC Inspector](https://github.com/PKHarsimran/IOC-Inspector) — the real tool behind gate A.
+
+<p><img src="./profile/arcade/relic-f418aa8aa49fee65.svg" alt="Snapshot relic F418AA8A: Patch Imp, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
+
+[Open your creature art](./profile/arcade/relic-f418aa8aa49fee65.svg)
+
+</details>
+
+<details>
+<summary><strong>🔐 Hatch 03</strong> · <code>835</code></summary>
 <br>
 
 ↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
@@ -347,12 +347,9 @@ The tools do useful work. Hacker Bender handles the side quests. Crack today’s
 <summary><strong>⏪ Checkpoint rewind</strong> <sub>· what changed?</sub></summary>
 <br>
 
-Snapshots: **2026-12-08 21:23:29** → **2026-12-09 14:00:20** UTC. Comparing the three selected public projects.
+Snapshots: **2026-12-09 14:00:20** → **2026-12-09 14:41:51** UTC. Comparing the three selected public projects.
 
-| Project | Signal | Before | Now |
-| --- | --- | --- | --- |
-| SwiftIOC | latest commit at | 2026-12-08T15:59:30Z | 2026-12-09T09:15:06Z |
-| Website Downloader | stars | 249 | 250 |
+**Quiet checkpoint.** No changes in releases, CI, stars, or latest commit times.
 
 </details>
 
