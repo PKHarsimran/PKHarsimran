@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="248.14" viewBox="0 0 1000 248.14" role="img" aria-labelledby="activity-title activity-desc"><title id="activity-title">GitHub activity and language mix</title><desc id="activity-desc">The current generated GitHub statistics and language cards, arranged for desktop reading.</desc><style>@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-delay:0ms!important;animation-iteration-count:1!important}}</style><svg width="594.25" height="248.14" viewBox="0 0 467 195" fill="none" role="img" aria-labelledby="stats-descId" x="0.00" y="0.00">
         <title id="stats-titleId">Harsimran Sidhu's GitHub Stats, Rank: A-</title>
-        <desc id="stats-descId">Total Stars Earned: 284, Total Commits  : 4115, Total PRs: 197, Total Issues: 11, Contributed to (last year): 2</desc>
+        <desc id="stats-descId">Total Stars Earned: 284, Total Commits  : 4116, Total PRs: 197, Total Issues: 11, Contributed to (last year): 2</desc>
         <style>
           .stats-header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -64,7 +64,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 62.914895418661224;
+        stroke-dashoffset: 62.91322037885631;
       }
     }
   
@@ -282,21 +282,21 @@
           <rect x="0" y="0" width="250" height="8" fill="white" rx="5" />
         </mask>
         
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="0" y="0" width="130.87" height="8" fill="#3572A5" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="0" y="0" width="130.94" height="8" fill="#3572A5" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="130.87" y="0" width="63.42" height="8" fill="#f1e05a" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="130.94" y="0" width="63.38" height="8" fill="#f1e05a" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="194.29000000000002" y="0" width="23.93" height="8" fill="#663399" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="194.32" y="0" width="23.92" height="8" fill="#663399" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="218.22000000000003" y="0" width="19.68" height="8" fill="#e34c26" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="218.24" y="0" width="19.66" height="8" fill="#e34c26" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="237.90000000000003" y="0" width="17.47" height="8" fill="#945db7" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="237.9" y="0" width="17.46" height="8" fill="#945db7" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="245.37000000000003" y="0" width="12.34" height="8" fill="#89e051" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="245.36" y="0" width="12.34" height="8" fill="#89e051" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="247.71000000000004" y="0" width="11.24" height="8" fill="#f34b7d" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="247.70000000000002" y="0" width="11.24" height="8" fill="#f34b7d" />
       
-        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="248.95000000000005" y="0" width="11.05" height="8" fill="#858585" />
+        <rect mask="url(#langs-rect-mask)" data-testid="lang-progress" x="248.94000000000003" y="0" width="11.05" height="8" fill="#858585" />
       
       
     <g transform="translate(0, 25)">
@@ -304,14 +304,14 @@
     <g class="langs-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#3572A5" />
       <text data-testid="lang-name" x="15" y="10" class="langs-lang-name">
-        Python 52.35%
+        Python 52.38%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="langs-stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f1e05a" />
       <text data-testid="lang-name" x="15" y="10" class="langs-lang-name">
-        JavaScript 25.37%
+        JavaScript 25.35%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
@@ -332,7 +332,7 @@
     <g class="langs-stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#945db7" />
       <text data-testid="lang-name" x="15" y="10" class="langs-lang-name">
-        Visual Basic 2.99%
+        Visual Basic 2.98%
       </text>
     </g>
   </g><g transform="translate(0, 25)">
