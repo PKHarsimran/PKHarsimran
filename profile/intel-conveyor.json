@@ -1,17 +1,17 @@
 {
-  "observed_at": "2026-12-10T01:04:55Z",
-  "collection_at": "2026-12-09T09:14:09Z",
+  "observed_at": "2026-12-11T03:48:54Z",
+  "collection_at": "2026-12-10T19:12:02Z",
   "source": "https://harsim.ca/SwiftIOC-Automated-Threat-Intelligence-Collector/diagnostics/run.json",
-  "observables": 8064,
-  "vulnerabilities": 1936,
-  "duplicates_removed": 5027,
+  "observables": 7603,
+  "vulnerabilities": 2397,
+  "duplicates_removed": 5055,
   "retained": 10000,
   "delta": {
-    "added": 6918,
-    "updated": 524,
-    "removed": 6918
+    "added": 7565,
+    "updated": 37,
+    "removed": 7565
   },
   "latest_attempt": "accepted",
-  "attempt_at": "2026-12-09T09:14:01Z",
+  "attempt_at": "2026-12-10T19:11:56Z",
   "scope": "Retained snapshot and one collection interval; not threats detected or local incidents."
 }
