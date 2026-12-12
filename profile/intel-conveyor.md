@@ -1,6 +1,6 @@
 # SwiftIOC intelligence conveyor
 
-Collection: 2026-12-10T19:12:02Z. Observed: 2026-12-11T03:48:54Z.
+Collection: 2026-12-10T19:12:02Z. Observed: 2026-12-12T03:42:02Z.
 
 - Retained observables: 7,603
 - Retained CVEs: 2,397
