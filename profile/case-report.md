@@ -1,14 +1,15 @@
-# IOC Inspector case file / 2026-W50
+# IOC Inspector case file / 2026-W51
 
-The meeting invite with a quiet hyperlink
+The invoice with two destinations
 
 Owned harmless training PDF. Static analysis; external reputation lookups disabled. The tool verdict is not a security guarantee.
 
-Released source: [v0.2.0](https://github.com/PKHarsimran/IOC-Inspector/tree/6a32620ad18f8f254cbd1ce83b2ac83dbedc651b). Fixture SHA-256: `59abbec62bee154c5e711dd42dd8956a30f9e41823d67d236dc9f60df140c9d8`.
+Released source: [v0.2.0](https://github.com/PKHarsimran/IOC-Inspector/tree/6a32620ad18f8f254cbd1ce83b2ac83dbedc651b). Fixture SHA-256: `cc2c53e0300f4b1bef8101e1a77acd6a71ef1be06935fc885a514f6490f98010`.
 
-Actual tool verdict: **benign**, score **0**. 2 unique URLs and 1 IP.
+Actual tool verdict: **benign**, score **0**. 3 unique URLs and 1 IP.
 
-- `hxxp://203[.]0[.]113[.]17/meeting`
-- `hxxps://example[.]org/agenda`
+- `hxxp://192[.]0[.]2[.]42/receipt`
+- `hxxps://example[.]org/help`
+- `hxxps://portal[.]example[.]com/invoice`
 
 [Raw findings](./case-report.json) · [Reproducible fixture recipe](../demos/cases.json)
