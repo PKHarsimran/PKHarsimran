@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-15T06:41:07Z",
-  "calendar_observed_at": "2026-12-15T06:41:07Z",
-  "fingerprint": "5c2936a31569891203d4812f0729039f73ca3b6034debc397eb4f75b7c9ebe1b",
-  "serial": "5C2936A3",
-  "asset_id": "5c2936a315698912",
+  "generated_at": "2026-12-16T04:20:29Z",
+  "calendar_observed_at": "2026-12-16T04:20:29Z",
+  "fingerprint": "b2445dddff2ade4837a191bbe9354d77a3ff0db6fe5e4af02b835573085ff4b1",
+  "serial": "B2445DDD",
+  "asset_id": "b2445dddff2ade48",
   "retained": [
-    "c1efa9e4e35aa798",
     "cb11fe315e41a345",
     "e320c3ebdb0c6f1f",
     "bae14393990faa11",
@@ -20,20 +19,21 @@
     "297697cd2b9ebe0c",
     "55ee93806c755e10",
     "cc1acdc383eaebb0",
-    "5c2936a315698912"
+    "5c2936a315698912",
+    "b2445dddff2ade48"
   ],
   "assets": {
-    "heist": "arcade/heist-5c2936a315698912.svg",
-    "mobile": "arcade/heist-5c2936a315698912-mobile.svg",
-    "relic": "arcade/relic-5c2936a315698912.svg"
+    "heist": "arcade/heist-b2445dddff2ade48.svg",
+    "mobile": "arcade/heist-b2445dddff2ade48-mobile.svg",
+    "relic": "arcade/relic-b2445dddff2ade48.svg"
   },
-  "relic_name": "Log Sprite",
+  "relic_name": "Cache Goblin",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "SwiftIOC",
-      "display": "v0.1.0",
+      "source": "IOC Inspector",
+      "display": "v0.2.0",
       "hint": "Patch version: ones digit.",
       "value": 0,
       "digit": 0
@@ -42,10 +42,10 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Days with activity",
-      "display": "365",
+      "display": "366",
       "hint": "Take the ones digit.",
-      "value": 365,
-      "digit": 5
+      "value": 366,
+      "digit": 6
     },
     {
       "id": "C",
@@ -62,42 +62,16 @@
     "A",
     "B"
   ],
-  "solution": "905",
+  "solution": "906",
   "choices": [
-    "368",
-    "905",
-    "042"
+    "906",
+    "369",
+    "043"
   ],
-  "tool_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
-  "tool_name": "SwiftIOC",
+  "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
+  "tool_name": "IOC Inspector",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-14T00:57:04Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 16,
-          "latest_commit_at": "2026-12-13T19:34:05Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 252,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-15T06:41:07Z",
       "projects": [
         {
@@ -123,12 +97,38 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2026-12-16T04:20:29Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 16,
+          "latest_commit_at": "2026-12-16T00:46:59Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 252,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-13T19:34:05Z",
-        "after": "2026-12-14T21:38:41Z"
+        "before": "2026-12-14T21:38:41Z",
+        "after": "2026-12-16T00:46:59Z"
       }
     ]
   },
