@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-16T04:20:29Z",
-  "calendar_observed_at": "2026-12-16T04:20:29Z",
-  "fingerprint": "b2445dddff2ade4837a191bbe9354d77a3ff0db6fe5e4af02b835573085ff4b1",
-  "serial": "B2445DDD",
-  "asset_id": "b2445dddff2ade48",
+  "generated_at": "2026-12-16T19:28:04Z",
+  "calendar_observed_at": "2026-12-16T19:28:04Z",
+  "fingerprint": "cd863bca552cfb242ac6a81f8e7683750b2fe4d0d9eb6590904180223b4a2116",
+  "serial": "CD863BCA",
+  "asset_id": "cd863bca552cfb24",
   "retained": [
-    "cb11fe315e41a345",
     "e320c3ebdb0c6f1f",
     "bae14393990faa11",
     "9615277c1d836115",
@@ -20,23 +19,24 @@
     "55ee93806c755e10",
     "cc1acdc383eaebb0",
     "5c2936a315698912",
-    "b2445dddff2ade48"
+    "b2445dddff2ade48",
+    "cd863bca552cfb24"
   ],
   "assets": {
-    "heist": "arcade/heist-b2445dddff2ade48.svg",
-    "mobile": "arcade/heist-b2445dddff2ade48-mobile.svg",
-    "relic": "arcade/relic-b2445dddff2ade48.svg"
+    "heist": "arcade/heist-cd863bca552cfb24.svg",
+    "mobile": "arcade/heist-cd863bca552cfb24-mobile.svg",
+    "relic": "arcade/relic-cd863bca552cfb24.svg"
   },
-  "relic_name": "Cache Goblin",
+  "relic_name": "Byte Moth",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
       "source": "IOC Inspector",
       "display": "v0.2.0",
-      "hint": "Patch version: ones digit.",
-      "value": 0,
-      "digit": 0
+      "hint": "Minor version: ones digit.",
+      "value": 2,
+      "digit": 2
     },
     {
       "id": "B",
@@ -58,46 +58,20 @@
     }
   ],
   "route": [
-    "C",
     "A",
+    "C",
     "B"
   ],
-  "solution": "906",
+  "solution": "296",
   "choices": [
-    "906",
-    "369",
-    "043"
+    "759",
+    "296",
+    "433"
   ],
   "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
   "tool_name": "IOC Inspector",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-15T06:41:07Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 16,
-          "latest_commit_at": "2026-12-14T21:38:41Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 252,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-16T04:20:29Z",
       "projects": [
         {
@@ -123,12 +97,38 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2026-12-16T19:28:04Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 16,
+          "latest_commit_at": "2026-12-16T15:42:07Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 252,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-14T21:38:41Z",
-        "after": "2026-12-16T00:46:59Z"
+        "before": "2026-12-16T00:46:59Z",
+        "after": "2026-12-16T15:42:07Z"
       }
     ]
   },
