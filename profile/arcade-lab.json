@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-19T14:59:36Z",
-  "calendar_observed_at": "2026-12-19T14:59:36Z",
-  "fingerprint": "79e69aa3fe011d75944246a1cba81c6ffc5bc097cd75baa74f2dbc6f8c3d3877",
-  "serial": "79E69AA3",
-  "asset_id": "79e69aa3fe011d75",
+  "generated_at": "2026-12-20T15:15:43Z",
+  "calendar_observed_at": "2026-12-20T15:15:43Z",
+  "fingerprint": "4d28c4f57725d146d02210589ed5ed609d0a249ec58153118e9bd58ff11c3bb7",
+  "serial": "4D28C4F5",
+  "asset_id": "4d28c4f57725d146",
   "retained": [
-    "3fcfbcf4f055c2da",
     "f418aa8aa49fee65",
     "e73819b9676a85dd",
     "86e5072613fdc645",
@@ -20,20 +19,21 @@
     "cd863bca552cfb24",
     "5040e015e50afe2b",
     "d92cc534dfb4466d",
-    "79e69aa3fe011d75"
+    "79e69aa3fe011d75",
+    "4d28c4f57725d146"
   ],
   "assets": {
-    "heist": "arcade/heist-79e69aa3fe011d75.svg",
-    "mobile": "arcade/heist-79e69aa3fe011d75-mobile.svg",
-    "relic": "arcade/relic-79e69aa3fe011d75.svg"
+    "heist": "arcade/heist-4d28c4f57725d146.svg",
+    "mobile": "arcade/heist-4d28c4f57725d146-mobile.svg",
+    "relic": "arcade/relic-4d28c4f57725d146.svg"
   },
-  "relic_name": "Patch Imp",
+  "relic_name": "Signal Sprout",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "IOC Inspector",
-      "display": "v0.2.0",
+      "source": "Website Downloader",
+      "display": "v2.7.0",
       "hint": "Patch version: ones digit.",
       "value": 0,
       "digit": 0
@@ -41,10 +41,10 @@
     {
       "id": "B",
       "label": "CALENDAR",
-      "source": "Last 30 days / contributions",
-      "display": "233",
+      "source": "Days with activity",
+      "display": "363",
       "hint": "Take the ones digit.",
-      "value": 233,
+      "value": 363,
       "digit": 3
     },
     {
@@ -58,46 +58,20 @@
     }
   ],
   "route": [
-    "A",
     "B",
-    "C"
+    "C",
+    "A"
   ],
-  "solution": "033",
+  "solution": "330",
   "choices": [
-    "170",
-    "033",
-    "496"
+    "793",
+    "467",
+    "330"
   ],
-  "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
-  "tool_name": "IOC Inspector",
+  "tool_url": "https://github.com/PKHarsimran/website-downloader",
+  "tool_name": "Website Downloader",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-18T15:47:07Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 16,
-          "latest_commit_at": "2026-12-18T14:38:51Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 254,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-19T14:59:36Z",
       "projects": [
         {
@@ -123,12 +97,44 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2026-12-20T15:15:43Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 17,
+          "latest_commit_at": "2026-12-20T14:31:18Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 254,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
+        "field": "stars",
+        "before": 16,
+        "after": 17
+      },
+      {
+        "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-18T14:38:51Z",
-        "after": "2026-12-19T14:40:58Z"
+        "before": "2026-12-19T14:40:58Z",
+        "after": "2026-12-20T14:31:18Z"
       }
     ]
   },
