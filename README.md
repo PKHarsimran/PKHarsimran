@@ -296,46 +296,46 @@ Hacker Bender is off the clock. **You have side quests.** Find the secret termin
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-4de08365d83d3680-mobile.svg">
-  <img src="./profile/arcade/heist-4de08365d83d3680.svg" alt="Signal Heist. Route: C, then B, then A. Gate A: Website Downloader, v2.7.0. Patch version: ones digit. Gate B: Last 30 days / contributions, 204. Take the ones digit. Gate C: Passing checks / selected 3, 3. Take the ones digit. Choose a three-digit code below." width="100%">
+  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-84aad02cb34efcd9-mobile.svg">
+  <img src="./profile/arcade/heist-84aad02cb34efcd9.svg" alt="Signal Heist. Route: B, then A, then C. Gate A: IOC Inspector, v0.2.0. Patch version: ones digit. Gate B: Last 30 days / contributions, 202. Take the ones digit. Gate C: Stars / selected 3 projects, 273. Take the ones digit. Choose a three-digit code below." width="100%">
 </picture>
 </p>
 
 **Three clues → one code → a tiny creature.** Take each gate’s digit, follow the printed route, and open a code hatch.
 
 <details>
-<summary><strong>🔐 Hatch 01</strong> · <code>803</code></summary>
+<summary><strong>🔐 Hatch 01</strong> · <code>203</code></summary>
 <br>
 
-↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
-
-</details>
-
-<details>
-<summary><strong>🔐 Hatch 02</strong> · <code>477</code></summary>
-<br>
-
-↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
-
-</details>
-
-<details>
-<summary><strong>🔐 Hatch 03</strong> · <code>340</code></summary>
-<br>
-
-🔓 **Signal recovered.** C → B → A gives **340**.
+🔓 **Signal recovered.** B → A → C gives **203**.
 
 | Gate | Clue | Digit |
 | --- | --- | ---: |
-| A | Website Downloader: v2.7.0 | 0 |
-| B | Last 30 days / contributions: 204 | 4 |
-| C | Passing checks / selected 3: 3 | 3 |
+| A | IOC Inspector: v0.2.0 | 0 |
+| B | Last 30 days / contributions: 202 | 2 |
+| C | Stars / selected 3 projects: 273 | 3 |
 
-**Next side quest:** [Explore Website Downloader](https://github.com/PKHarsimran/website-downloader) — the real tool behind gate A.
+**Next side quest:** [Explore IOC Inspector](https://github.com/PKHarsimran/IOC-Inspector) — the real tool behind gate A.
 
-<p><img src="./profile/arcade/relic-4de08365d83d3680.svg" alt="Snapshot relic 4DE08365: Cache Goblin, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
+<p><img src="./profile/arcade/relic-84aad02cb34efcd9.svg" alt="Snapshot relic 84AAD02C: Packet Pixie, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
 
-[Open your creature art](./profile/arcade/relic-4de08365d83d3680.svg)
+[Open your creature art](./profile/arcade/relic-84aad02cb34efcd9.svg)
+
+</details>
+
+<details>
+<summary><strong>🔐 Hatch 02</strong> · <code>340</code></summary>
+<br>
+
+↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
+
+</details>
+
+<details>
+<summary><strong>🔐 Hatch 03</strong> · <code>666</code></summary>
+<br>
+
+↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
 
 </details>
 
@@ -343,7 +343,7 @@ Hacker Bender is off the clock. **You have side quests.** Find the secret termin
 <summary><strong>⏪ Checkpoint rewind</strong> <sub>· what changed?</sub></summary>
 <br>
 
-Snapshots: **2026-12-22 16:48:44** → **2026-12-23 16:38:58** UTC. Comparing the three selected public projects.
+Snapshots: **2026-12-23 16:38:58** → **2026-12-24 16:31:27** UTC. Comparing the three selected public projects.
 
 **Quiet checkpoint.** No changes in releases, CI, stars, or latest commit times.
 
