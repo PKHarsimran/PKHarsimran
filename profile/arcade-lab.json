@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-24T16:31:27Z",
-  "calendar_observed_at": "2026-12-24T16:31:27Z",
-  "fingerprint": "84aad02cb34efcd967b8a007506723e2e3d765aad2c83bbf2b724f6d3010e6ad",
-  "serial": "84AAD02C",
-  "asset_id": "84aad02cb34efcd9",
+  "generated_at": "2026-12-25T16:36:40Z",
+  "calendar_observed_at": "2026-12-25T16:36:40Z",
+  "fingerprint": "7b6dc59abf12aeaf028bccf62754396d673f6ba21aaec96449135087ee4a2a0a",
+  "serial": "7B6DC59A",
+  "asset_id": "7b6dc59abf12aeaf",
   "retained": [
-    "297697cd2b9ebe0c",
     "55ee93806c755e10",
     "cc1acdc383eaebb0",
     "5c2936a315698912",
@@ -20,14 +19,15 @@
     "3188b7514a34b6a5",
     "8524f4fe082e9e29",
     "4de08365d83d3680",
-    "84aad02cb34efcd9"
+    "84aad02cb34efcd9",
+    "7b6dc59abf12aeaf"
   ],
   "assets": {
-    "heist": "arcade/heist-84aad02cb34efcd9.svg",
-    "mobile": "arcade/heist-84aad02cb34efcd9-mobile.svg",
-    "relic": "arcade/relic-84aad02cb34efcd9.svg"
+    "heist": "arcade/heist-7b6dc59abf12aeaf.svg",
+    "mobile": "arcade/heist-7b6dc59abf12aeaf-mobile.svg",
+    "relic": "arcade/relic-7b6dc59abf12aeaf.svg"
   },
-  "relic_name": "Packet Pixie",
+  "relic_name": "Null Navigator",
   "gates": [
     {
       "id": "A",
@@ -42,37 +42,37 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Last 30 days / contributions",
-      "display": "202",
+      "display": "195",
       "hint": "Take the ones digit.",
-      "value": 202,
-      "digit": 2
+      "value": 195,
+      "digit": 5
     },
     {
       "id": "C",
       "label": "BUILD RADAR",
-      "source": "Stars / selected 3 projects",
-      "display": "273",
+      "source": "Passing checks / selected 3",
+      "display": "3",
       "hint": "Take the ones digit.",
-      "value": 273,
+      "value": 3,
       "digit": 3
     }
   ],
   "route": [
-    "B",
+    "C",
     "A",
-    "C"
+    "B"
   ],
-  "solution": "203",
+  "solution": "305",
   "choices": [
-    "203",
-    "340",
-    "666"
+    "305",
+    "768",
+    "442"
   ],
   "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
   "tool_name": "IOC Inspector",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-23T16:38:58Z",
+      "generated_at": "2026-12-24T16:31:27Z",
       "projects": [
         {
           "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
@@ -98,7 +98,7 @@
       ]
     },
     "current": {
-      "generated_at": "2026-12-24T16:31:27Z",
+      "generated_at": "2026-12-25T16:36:40Z",
       "projects": [
         {
           "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
