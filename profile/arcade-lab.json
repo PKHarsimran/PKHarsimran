@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-25T16:36:40Z",
-  "calendar_observed_at": "2026-12-25T16:36:40Z",
-  "fingerprint": "7b6dc59abf12aeaf028bccf62754396d673f6ba21aaec96449135087ee4a2a0a",
-  "serial": "7B6DC59A",
-  "asset_id": "7b6dc59abf12aeaf",
+  "generated_at": "2026-12-26T15:42:58Z",
+  "calendar_observed_at": "2026-12-26T15:42:58Z",
+  "fingerprint": "e40f3d74da30b3029e3fb54f57e317e1476f21556ddefd6da032dbefcf2b767d",
+  "serial": "E40F3D74",
+  "asset_id": "e40f3d74da30b302",
   "retained": [
-    "55ee93806c755e10",
     "cc1acdc383eaebb0",
     "5c2936a315698912",
     "b2445dddff2ade48",
@@ -20,59 +19,60 @@
     "8524f4fe082e9e29",
     "4de08365d83d3680",
     "84aad02cb34efcd9",
-    "7b6dc59abf12aeaf"
+    "7b6dc59abf12aeaf",
+    "e40f3d74da30b302"
   ],
   "assets": {
-    "heist": "arcade/heist-7b6dc59abf12aeaf.svg",
-    "mobile": "arcade/heist-7b6dc59abf12aeaf-mobile.svg",
-    "relic": "arcade/relic-7b6dc59abf12aeaf.svg"
+    "heist": "arcade/heist-e40f3d74da30b302.svg",
+    "mobile": "arcade/heist-e40f3d74da30b302-mobile.svg",
+    "relic": "arcade/relic-e40f3d74da30b302.svg"
   },
-  "relic_name": "Null Navigator",
+  "relic_name": "Log Sprite",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "IOC Inspector",
-      "display": "v0.2.0",
-      "hint": "Patch version: ones digit.",
-      "value": 0,
-      "digit": 0
+      "source": "Website Downloader",
+      "display": "v2.7.0",
+      "hint": "Minor version: ones digit.",
+      "value": 7,
+      "digit": 7
     },
     {
       "id": "B",
       "label": "CALENDAR",
       "source": "Last 30 days / contributions",
-      "display": "195",
+      "display": "190",
       "hint": "Take the ones digit.",
-      "value": 195,
-      "digit": 5
+      "value": 190,
+      "digit": 0
     },
     {
       "id": "C",
       "label": "BUILD RADAR",
-      "source": "Passing checks / selected 3",
-      "display": "3",
+      "source": "Stars / selected 3 projects",
+      "display": "273",
       "hint": "Take the ones digit.",
-      "value": 3,
+      "value": 273,
       "digit": 3
     }
   ],
   "route": [
-    "C",
+    "B",
     "A",
-    "B"
+    "C"
   ],
-  "solution": "305",
+  "solution": "073",
   "choices": [
-    "305",
-    "768",
-    "442"
+    "073",
+    "536",
+    "210"
   ],
-  "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
-  "tool_name": "IOC Inspector",
+  "tool_url": "https://github.com/PKHarsimran/website-downloader",
+  "tool_name": "Website Downloader",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-24T16:31:27Z",
+      "generated_at": "2026-12-25T16:36:40Z",
       "projects": [
         {
           "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
@@ -98,7 +98,7 @@
       ]
     },
     "current": {
-      "generated_at": "2026-12-25T16:36:40Z",
+      "generated_at": "2026-12-26T15:42:58Z",
       "projects": [
         {
           "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
