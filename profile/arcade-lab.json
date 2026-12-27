@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-26T15:42:58Z",
-  "calendar_observed_at": "2026-12-26T15:42:58Z",
-  "fingerprint": "e40f3d74da30b3029e3fb54f57e317e1476f21556ddefd6da032dbefcf2b767d",
-  "serial": "E40F3D74",
-  "asset_id": "e40f3d74da30b302",
+  "generated_at": "2026-12-27T16:12:40Z",
+  "calendar_observed_at": "2026-12-27T16:12:40Z",
+  "fingerprint": "99e042527a69eb53a22677d9af461bb4e6b00fd686e9cf81326ff102712d42d5",
+  "serial": "99E04252",
+  "asset_id": "99e042527a69eb53",
   "retained": [
-    "cc1acdc383eaebb0",
     "5c2936a315698912",
     "b2445dddff2ade48",
     "cd863bca552cfb24",
@@ -20,32 +19,33 @@
     "4de08365d83d3680",
     "84aad02cb34efcd9",
     "7b6dc59abf12aeaf",
-    "e40f3d74da30b302"
+    "e40f3d74da30b302",
+    "99e042527a69eb53"
   ],
   "assets": {
-    "heist": "arcade/heist-e40f3d74da30b302.svg",
-    "mobile": "arcade/heist-e40f3d74da30b302-mobile.svg",
-    "relic": "arcade/relic-e40f3d74da30b302.svg"
+    "heist": "arcade/heist-99e042527a69eb53.svg",
+    "mobile": "arcade/heist-99e042527a69eb53-mobile.svg",
+    "relic": "arcade/relic-99e042527a69eb53.svg"
   },
-  "relic_name": "Log Sprite",
+  "relic_name": "Port Nomad",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "Website Downloader",
-      "display": "v2.7.0",
-      "hint": "Minor version: ones digit.",
-      "value": 7,
-      "digit": 7
+      "source": "IOC Inspector",
+      "display": "v0.2.0",
+      "hint": "Patch version: ones digit.",
+      "value": 0,
+      "digit": 0
     },
     {
       "id": "B",
       "label": "CALENDAR",
       "source": "Last 30 days / contributions",
-      "display": "190",
+      "display": "183",
       "hint": "Take the ones digit.",
-      "value": 190,
-      "digit": 0
+      "value": 183,
+      "digit": 3
     },
     {
       "id": "C",
@@ -58,21 +58,21 @@
     }
   ],
   "route": [
-    "B",
     "A",
+    "B",
     "C"
   ],
-  "solution": "073",
+  "solution": "033",
   "choices": [
-    "073",
-    "536",
-    "210"
+    "496",
+    "170",
+    "033"
   ],
-  "tool_url": "https://github.com/PKHarsimran/website-downloader",
-  "tool_name": "Website Downloader",
+  "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
+  "tool_name": "IOC Inspector",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-25T16:36:40Z",
+      "generated_at": "2026-12-26T15:42:58Z",
       "projects": [
         {
           "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
@@ -98,7 +98,7 @@
       ]
     },
     "current": {
-      "generated_at": "2026-12-26T15:42:58Z",
+      "generated_at": "2026-12-27T16:12:40Z",
       "projects": [
         {
           "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
