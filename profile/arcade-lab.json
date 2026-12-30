@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-29T17:17:29Z",
-  "calendar_observed_at": "2026-12-29T17:17:29Z",
-  "fingerprint": "072fface5c4fb1f2f7989ff95312a2a278e12b06ec18af42982e175149f63841",
-  "serial": "072FFACE",
-  "asset_id": "072fface5c4fb1f2",
+  "generated_at": "2026-12-30T17:01:26Z",
+  "calendar_observed_at": "2026-12-30T17:01:26Z",
+  "fingerprint": "fd0afa70d66d8963b7776fe7d5705cf68fd8d9760348fe61faa8cc26df82944b",
+  "serial": "FD0AFA70",
+  "asset_id": "fd0afa70d66d8963",
   "retained": [
-    "cd863bca552cfb24",
     "5040e015e50afe2b",
     "d92cc534dfb4466d",
     "79e69aa3fe011d75",
@@ -20,23 +19,24 @@
     "e40f3d74da30b302",
     "99e042527a69eb53",
     "9a492256255e41c5",
-    "072fface5c4fb1f2"
+    "072fface5c4fb1f2",
+    "fd0afa70d66d8963"
   ],
   "assets": {
-    "heist": "arcade/heist-072fface5c4fb1f2.svg",
-    "mobile": "arcade/heist-072fface5c4fb1f2-mobile.svg",
-    "relic": "arcade/relic-072fface5c4fb1f2.svg"
+    "heist": "arcade/heist-fd0afa70d66d8963.svg",
+    "mobile": "arcade/heist-fd0afa70d66d8963-mobile.svg",
+    "relic": "arcade/relic-fd0afa70d66d8963.svg"
   },
-  "relic_name": "Log Sprite",
+  "relic_name": "Port Nomad",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "SwiftIOC",
-      "display": "v0.1.0",
-      "hint": "Minor version: ones digit.",
-      "value": 1,
-      "digit": 1
+      "source": "Website Downloader",
+      "display": "v2.7.0",
+      "hint": "Patch version: ones digit.",
+      "value": 0,
+      "digit": 0
     },
     {
       "id": "B",
@@ -58,46 +58,20 @@
     }
   ],
   "route": [
-    "C",
     "B",
+    "C",
     "A"
   ],
-  "solution": "491",
+  "solution": "940",
   "choices": [
-    "491",
-    "628",
-    "954"
+    "403",
+    "077",
+    "940"
   ],
-  "tool_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
-  "tool_name": "SwiftIOC",
+  "tool_url": "https://github.com/PKHarsimran/website-downloader",
+  "tool_name": "Website Downloader",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-28T20:02:57Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 17,
-          "latest_commit_at": "2026-12-20T14:31:18Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 256,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-29T17:17:29Z",
       "projects": [
         {
@@ -123,14 +97,33 @@
         }
       ]
     },
-    "changes": [
-      {
-        "project": "SwiftIOC",
-        "field": "latest_commit_at",
-        "before": "2026-12-20T14:31:18Z",
-        "after": "2026-12-29T02:51:44Z"
-      }
-    ]
+    "current": {
+      "generated_at": "2026-12-30T17:01:26Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 17,
+          "latest_commit_at": "2026-12-29T02:51:44Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 256,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
+    "changes": []
   },
   "sources": [
     "public-pulse.json",
