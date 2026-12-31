@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-30T17:01:26Z",
-  "calendar_observed_at": "2026-12-30T17:01:26Z",
-  "fingerprint": "fd0afa70d66d8963b7776fe7d5705cf68fd8d9760348fe61faa8cc26df82944b",
-  "serial": "FD0AFA70",
-  "asset_id": "fd0afa70d66d8963",
+  "generated_at": "2026-12-31T17:14:24Z",
+  "calendar_observed_at": "2026-12-31T17:14:24Z",
+  "fingerprint": "c3ce872dbf2ea591abdadb119bdd3190fdeae6ff86ed7a292a316738bc4e3943",
+  "serial": "C3CE872D",
+  "asset_id": "c3ce872dbf2ea591",
   "retained": [
-    "5040e015e50afe2b",
     "d92cc534dfb4466d",
     "79e69aa3fe011d75",
     "4d28c4f57725d146",
@@ -20,20 +19,21 @@
     "99e042527a69eb53",
     "9a492256255e41c5",
     "072fface5c4fb1f2",
-    "fd0afa70d66d8963"
+    "fd0afa70d66d8963",
+    "c3ce872dbf2ea591"
   ],
   "assets": {
-    "heist": "arcade/heist-fd0afa70d66d8963.svg",
-    "mobile": "arcade/heist-fd0afa70d66d8963-mobile.svg",
-    "relic": "arcade/relic-fd0afa70d66d8963.svg"
+    "heist": "arcade/heist-c3ce872dbf2ea591.svg",
+    "mobile": "arcade/heist-c3ce872dbf2ea591-mobile.svg",
+    "relic": "arcade/relic-c3ce872dbf2ea591.svg"
   },
-  "relic_name": "Port Nomad",
+  "relic_name": "Packet Pixie",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "Website Downloader",
-      "display": "v2.7.0",
+      "source": "IOC Inspector",
+      "display": "v0.2.0",
       "hint": "Patch version: ones digit.",
       "value": 0,
       "digit": 0
@@ -42,62 +42,36 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Days with activity",
-      "display": "359",
+      "display": "361",
       "hint": "Take the ones digit.",
-      "value": 359,
-      "digit": 9
+      "value": 361,
+      "digit": 1
     },
     {
       "id": "C",
       "label": "BUILD RADAR",
-      "source": "Stars / selected 3 projects",
-      "display": "274",
+      "source": "Passing checks / selected 3",
+      "display": "3",
       "hint": "Take the ones digit.",
-      "value": 274,
-      "digit": 4
+      "value": 3,
+      "digit": 3
     }
   ],
   "route": [
-    "B",
     "C",
+    "B",
     "A"
   ],
-  "solution": "940",
+  "solution": "310",
   "choices": [
-    "403",
-    "077",
-    "940"
+    "310",
+    "773",
+    "447"
   ],
-  "tool_url": "https://github.com/PKHarsimran/website-downloader",
-  "tool_name": "Website Downloader",
+  "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
+  "tool_name": "IOC Inspector",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-29T17:17:29Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 17,
-          "latest_commit_at": "2026-12-29T02:51:44Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 256,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-30T17:01:26Z",
       "projects": [
         {
@@ -123,7 +97,40 @@
         }
       ]
     },
-    "changes": []
+    "current": {
+      "generated_at": "2026-12-31T17:14:24Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 17,
+          "latest_commit_at": "2026-12-31T16:37:21Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 256,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
+    "changes": [
+      {
+        "project": "SwiftIOC",
+        "field": "latest_commit_at",
+        "before": "2026-12-29T02:51:44Z",
+        "after": "2026-12-31T16:37:21Z"
+      }
+    ]
   },
   "sources": [
     "public-pulse.json",
