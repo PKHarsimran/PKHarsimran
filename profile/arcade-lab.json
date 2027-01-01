@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2026-12-31T17:14:24Z",
-  "calendar_observed_at": "2026-12-31T17:14:24Z",
-  "fingerprint": "c3ce872dbf2ea591abdadb119bdd3190fdeae6ff86ed7a292a316738bc4e3943",
-  "serial": "C3CE872D",
-  "asset_id": "c3ce872dbf2ea591",
+  "generated_at": "2027-01-01T17:27:31Z",
+  "calendar_observed_at": "2027-01-01T17:27:31Z",
+  "fingerprint": "4690dd60bb85543d429cc506676ad86446e3dc2eec2a5bf481485a176b7fe53d",
+  "serial": "4690DD60",
+  "asset_id": "4690dd60bb85543d",
   "retained": [
-    "d92cc534dfb4466d",
     "79e69aa3fe011d75",
     "4d28c4f57725d146",
     "3188b7514a34b6a5",
@@ -20,20 +19,21 @@
     "9a492256255e41c5",
     "072fface5c4fb1f2",
     "fd0afa70d66d8963",
-    "c3ce872dbf2ea591"
+    "c3ce872dbf2ea591",
+    "4690dd60bb85543d"
   ],
   "assets": {
-    "heist": "arcade/heist-c3ce872dbf2ea591.svg",
-    "mobile": "arcade/heist-c3ce872dbf2ea591-mobile.svg",
-    "relic": "arcade/relic-c3ce872dbf2ea591.svg"
+    "heist": "arcade/heist-4690dd60bb85543d.svg",
+    "mobile": "arcade/heist-4690dd60bb85543d-mobile.svg",
+    "relic": "arcade/relic-4690dd60bb85543d.svg"
   },
-  "relic_name": "Packet Pixie",
+  "relic_name": "Patch Imp",
   "gates": [
     {
       "id": "A",
       "label": "RELEASE",
-      "source": "IOC Inspector",
-      "display": "v0.2.0",
+      "source": "SwiftIOC",
+      "display": "v0.1.0",
       "hint": "Patch version: ones digit.",
       "value": 0,
       "digit": 0
@@ -42,10 +42,10 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Days with activity",
-      "display": "361",
+      "display": "362",
       "hint": "Take the ones digit.",
-      "value": 361,
-      "digit": 1
+      "value": 362,
+      "digit": 2
     },
     {
       "id": "C",
@@ -58,46 +58,20 @@
     }
   ],
   "route": [
-    "C",
+    "A",
     "B",
-    "A"
+    "C"
   ],
-  "solution": "310",
+  "solution": "023",
   "choices": [
-    "310",
-    "773",
-    "447"
+    "023",
+    "160",
+    "486"
   ],
-  "tool_url": "https://github.com/PKHarsimran/IOC-Inspector",
-  "tool_name": "IOC Inspector",
+  "tool_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
+  "tool_name": "SwiftIOC",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-30T17:01:26Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 17,
-          "latest_commit_at": "2026-12-29T02:51:44Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 256,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2026-12-31T17:14:24Z",
       "projects": [
         {
@@ -123,12 +97,38 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2027-01-01T17:27:31Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 17,
+          "latest_commit_at": "2027-01-01T17:07:46Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 256,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-29T02:51:44Z",
-        "after": "2026-12-31T16:37:21Z"
+        "before": "2026-12-31T16:37:21Z",
+        "after": "2027-01-01T17:07:46Z"
       }
     ]
   },

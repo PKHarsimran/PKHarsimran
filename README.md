@@ -296,35 +296,35 @@ Hacker Bender is off the clock. **You have side quests.** Find the secret termin
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-c3ce872dbf2ea591-mobile.svg">
-  <img src="./profile/arcade/heist-c3ce872dbf2ea591.svg" alt="Signal Heist. Route: C, then B, then A. Gate A: IOC Inspector, v0.2.0. Patch version: ones digit. Gate B: Days with activity, 361. Take the ones digit. Gate C: Passing checks / selected 3, 3. Take the ones digit. Choose a three-digit code below." width="100%">
+  <source media="(max-width: 600px)" srcset="./profile/arcade/heist-4690dd60bb85543d-mobile.svg">
+  <img src="./profile/arcade/heist-4690dd60bb85543d.svg" alt="Signal Heist. Route: A, then B, then C. Gate A: SwiftIOC, v0.1.0. Patch version: ones digit. Gate B: Days with activity, 362. Take the ones digit. Gate C: Passing checks / selected 3, 3. Take the ones digit. Choose a three-digit code below." width="100%">
 </picture>
 </p>
 
 **Three clues → one code → a tiny creature.** Take each gate’s digit, follow the printed route, and open a code hatch.
 
 <details>
-<summary><strong>🔐 Hatch 01</strong> · <code>310</code></summary>
+<summary><strong>🔐 Hatch 01</strong> · <code>023</code></summary>
 <br>
 
-🔓 **Signal recovered.** C → B → A gives **310**.
+🔓 **Signal recovered.** A → B → C gives **023**.
 
 | Gate | Clue | Digit |
 | --- | --- | ---: |
-| A | IOC Inspector: v0.2.0 | 0 |
-| B | Days with activity: 361 | 1 |
+| A | SwiftIOC: v0.1.0 | 0 |
+| B | Days with activity: 362 | 2 |
 | C | Passing checks / selected 3: 3 | 3 |
 
-**Next side quest:** [Explore IOC Inspector](https://github.com/PKHarsimran/IOC-Inspector) — the real tool behind gate A.
+**Next side quest:** [Explore SwiftIOC](https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector) — the real tool behind gate A.
 
-<p><img src="./profile/arcade/relic-c3ce872dbf2ea591.svg" alt="Snapshot relic C3CE872D: Packet Pixie, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
+<p><img src="./profile/arcade/relic-4690dd60bb85543d.svg" alt="Snapshot relic 4690DD60: Patch Imp, a symmetric pixel creature drawn from this public snapshot." width="600"></p>
 
-[Open your creature art](./profile/arcade/relic-c3ce872dbf2ea591.svg)
+[Open your creature art](./profile/arcade/relic-4690dd60bb85543d.svg)
 
 </details>
 
 <details>
-<summary><strong>🔐 Hatch 02</strong> · <code>773</code></summary>
+<summary><strong>🔐 Hatch 02</strong> · <code>160</code></summary>
 <br>
 
 ↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
@@ -332,7 +332,7 @@ Hacker Bender is off the clock. **You have side quests.** Find the secret termin
 </details>
 
 <details>
-<summary><strong>🔐 Hatch 03</strong> · <code>447</code></summary>
+<summary><strong>🔐 Hatch 03</strong> · <code>486</code></summary>
 <br>
 
 ↺ **Decoy hatch.** Check the ones digits and the route order. Another hatch awaits.
@@ -343,11 +343,11 @@ Hacker Bender is off the clock. **You have side quests.** Find the secret termin
 <summary><strong>⏪ Checkpoint rewind</strong> <sub>· what changed?</sub></summary>
 <br>
 
-Snapshots: **2026-12-30 17:01:26** → **2026-12-31 17:14:24** UTC. Comparing the three selected public projects.
+Snapshots: **2026-12-31 17:14:24** → **2027-01-01 17:27:31** UTC. Comparing the three selected public projects.
 
 | Project | Signal | Before | Now |
 | --- | --- | --- | --- |
-| SwiftIOC | latest commit at | 2026-12-29T02:51:44Z | 2026-12-31T16:37:21Z |
+| SwiftIOC | latest commit at | 2026-12-31T16:37:21Z | 2027-01-01T17:07:46Z |
 
 </details>
 
