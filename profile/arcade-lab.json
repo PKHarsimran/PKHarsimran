@@ -1,13 +1,12 @@
 {
   "schema": 1,
   "recipe": "signal-heist-v1",
-  "generated_at": "2027-01-01T17:27:31Z",
-  "calendar_observed_at": "2027-01-01T17:27:31Z",
-  "fingerprint": "4690dd60bb85543d429cc506676ad86446e3dc2eec2a5bf481485a176b7fe53d",
-  "serial": "4690DD60",
-  "asset_id": "4690dd60bb85543d",
+  "generated_at": "2027-01-02T16:17:54Z",
+  "calendar_observed_at": "2027-01-02T16:17:54Z",
+  "fingerprint": "1dac001925f02e9357b7fc6f62e7cf93eb0aa1c7fb0303d1ec93877ea10fcf3d",
+  "serial": "1DAC0019",
+  "asset_id": "1dac001925f02e93",
   "retained": [
-    "79e69aa3fe011d75",
     "4d28c4f57725d146",
     "3188b7514a34b6a5",
     "8524f4fe082e9e29",
@@ -20,14 +19,15 @@
     "072fface5c4fb1f2",
     "fd0afa70d66d8963",
     "c3ce872dbf2ea591",
-    "4690dd60bb85543d"
+    "4690dd60bb85543d",
+    "1dac001925f02e93"
   ],
   "assets": {
-    "heist": "arcade/heist-4690dd60bb85543d.svg",
-    "mobile": "arcade/heist-4690dd60bb85543d-mobile.svg",
-    "relic": "arcade/relic-4690dd60bb85543d.svg"
+    "heist": "arcade/heist-1dac001925f02e93.svg",
+    "mobile": "arcade/heist-1dac001925f02e93-mobile.svg",
+    "relic": "arcade/relic-1dac001925f02e93.svg"
   },
-  "relic_name": "Patch Imp",
+  "relic_name": "Port Nomad",
   "gates": [
     {
       "id": "A",
@@ -42,62 +42,36 @@
       "id": "B",
       "label": "CALENDAR",
       "source": "Days with activity",
-      "display": "362",
+      "display": "363",
       "hint": "Take the ones digit.",
-      "value": 362,
-      "digit": 2
+      "value": 363,
+      "digit": 3
     },
     {
       "id": "C",
       "label": "BUILD RADAR",
-      "source": "Passing checks / selected 3",
-      "display": "3",
+      "source": "Stars / selected 3 projects",
+      "display": "274",
       "hint": "Take the ones digit.",
-      "value": 3,
-      "digit": 3
+      "value": 274,
+      "digit": 4
     }
   ],
   "route": [
-    "A",
     "B",
+    "A",
     "C"
   ],
-  "solution": "023",
+  "solution": "304",
   "choices": [
-    "023",
-    "160",
-    "486"
+    "304",
+    "441",
+    "767"
   ],
   "tool_url": "https://github.com/PKHarsimran/SwiftIOC-Automated-Threat-Intelligence-Collector",
   "tool_name": "SwiftIOC",
   "rewind": {
     "previous": {
-      "generated_at": "2026-12-31T17:14:24Z",
-      "projects": [
-        {
-          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
-          "release": "v0.1.0",
-          "ci": "PASSING",
-          "stars": 17,
-          "latest_commit_at": "2026-12-31T16:37:21Z"
-        },
-        {
-          "repo": "IOC-Inspector",
-          "release": "v0.2.0",
-          "ci": "PASSING",
-          "stars": 1,
-          "latest_commit_at": "2026-10-28T00:10:26Z"
-        },
-        {
-          "repo": "website-downloader",
-          "release": "v2.7.0",
-          "ci": "PASSING",
-          "stars": 256,
-          "latest_commit_at": "2026-12-04T23:01:48Z"
-        }
-      ]
-    },
-    "current": {
       "generated_at": "2027-01-01T17:27:31Z",
       "projects": [
         {
@@ -123,12 +97,38 @@
         }
       ]
     },
+    "current": {
+      "generated_at": "2027-01-02T16:17:54Z",
+      "projects": [
+        {
+          "repo": "SwiftIOC-Automated-Threat-Intelligence-Collector",
+          "release": "v0.1.0",
+          "ci": "PASSING",
+          "stars": 17,
+          "latest_commit_at": "2027-01-02T05:25:03Z"
+        },
+        {
+          "repo": "IOC-Inspector",
+          "release": "v0.2.0",
+          "ci": "PASSING",
+          "stars": 1,
+          "latest_commit_at": "2026-10-28T00:10:26Z"
+        },
+        {
+          "repo": "website-downloader",
+          "release": "v2.7.0",
+          "ci": "PASSING",
+          "stars": 256,
+          "latest_commit_at": "2026-12-04T23:01:48Z"
+        }
+      ]
+    },
     "changes": [
       {
         "project": "SwiftIOC",
         "field": "latest_commit_at",
-        "before": "2026-12-31T16:37:21Z",
-        "after": "2027-01-01T17:07:46Z"
+        "before": "2027-01-01T17:07:46Z",
+        "after": "2027-01-02T05:25:03Z"
       }
     ]
   },
